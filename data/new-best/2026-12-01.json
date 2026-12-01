@@ -1,0 +1,2773 @@
+{
+  "date": "2026-12-01",
+  "snapshots": [
+    {
+      "source": "https://www.munpia.com/best/new.novel.today?displayType=LIST",
+      "collectedAt": "2026-12-01T14:48:49+09:00",
+      "aggregateAt": "2026-12-01T14:00:00+09:00",
+      "status": "complete",
+      "count": 200,
+      "missingRanks": [],
+      "cutoffs": {
+        "10": 1055,
+        "20": 706,
+        "50": 374,
+        "100": 104,
+        "200": 33
+      },
+      "rankings": [
+        {
+          "rank": 1,
+          "title": "은퇴당한 헌터는 미국령 무인도에서 개꿀 힐링합니다",
+          "author": "토산",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 21,
+          "views": 2476,
+          "changeType": "up",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/622189"
+        },
+        {
+          "rank": 2,
+          "title": "F급이라 이혼당했는데, 전처의 S급을 이자까지 회수함",
+          "author": "텐버드",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 22,
+          "views": 2429,
+          "changeType": "down",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/623845"
+        },
+        {
+          "rank": 3,
+          "title": "남작가 장남은 무신이었다",
+          "author": "넉울히",
+          "genres": [
+            "판타지",
+            "퓨전"
+          ],
+          "hours": 19,
+          "views": 2206,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/623916"
+        },
+        {
+          "rank": 4,
+          "title": "해고하셨으니 제 덕에 얻은 경험치는 회수할게요",
+          "author": "전설용용",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 22,
+          "views": 2154,
+          "changeType": "down",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/623348"
+        },
+        {
+          "rank": 5,
+          "title": "해고 했으니까 은퇴합니다. 게이트는 알아서 막으세요",
+          "author": "임부키",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 6,
+          "views": 1881,
+          "changeType": "down",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/623815"
+        },
+        {
+          "rank": 6,
+          "title": "추방했으면 환자는 알아서 살리세요",
+          "author": "실패전문가",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 17,
+          "views": 1476,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/623006"
+        },
+        {
+          "rank": 7,
+          "title": "스무살 애아빠가 돈이 너무 많음",
+          "author": "소수림",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 19,
+          "views": 1242,
+          "changeType": "up",
+          "change": "4",
+          "url": "https://www.munpia.com/novel/detail/623239"
+        },
+        {
+          "rank": 8,
+          "title": "코인으로 1조 벌고 은퇴했다",
+          "author": "월백남",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 23,
+          "views": 1200,
+          "changeType": "same",
+          "change": "—",
+          "url": "https://www.munpia.com/novel/detail/622153"
+        },
+        {
+          "rank": 9,
+          "title": "해고당한 날 랭커들의 치트가 막혔다",
+          "author": "노블조아",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 21,
+          "views": 1149,
+          "changeType": "up",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/623835"
+        },
+        {
+          "rank": 10,
+          "title": "추방당한 서포터가 버프를 회수했다",
+          "author": "범미르",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 18,
+          "views": 1055,
+          "changeType": "up",
+          "change": "6",
+          "url": "https://www.munpia.com/novel/detail/624226"
+        },
+        {
+          "rank": 11,
+          "title": "아내가 찾아준 비트코인 50,000개",
+          "author": "아침호수",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 2,
+          "views": 1050,
+          "changeType": "up",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/623440"
+        },
+        {
+          "rank": 12,
+          "title": "희생했어도 쫓아냈으니 미국은 너네 알아서 지키세요",
+          "author": "글로또",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 3,
+          "views": 995,
+          "changeType": "up",
+          "change": "28",
+          "url": "https://www.munpia.com/novel/detail/623708"
+        },
+        {
+          "rank": 13,
+          "title": "특수요원이 미국 깡촌에 집 샀더니 대박남",
+          "author": "글빚",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 15,
+          "views": 927,
+          "changeType": "up",
+          "change": "2",
+          "url": "https://www.munpia.com/novel/detail/623595"
+        },
+        {
+          "rank": 14,
+          "title": "배신당한 국정원 직원이 1890 미국 대재벌이 되었다",
+          "author": "코락스",
+          "genres": [
+            "대체역사",
+            "현대판타지"
+          ],
+          "hours": 20,
+          "views": 900,
+          "changeType": "same",
+          "change": "—",
+          "url": "https://www.munpia.com/novel/detail/624299"
+        },
+        {
+          "rank": 15,
+          "title": "해고했으면 영약은 알아서 만드세요",
+          "author": "즈즈브브",
+          "genres": [
+            "퓨전",
+            "현대판타지"
+          ],
+          "hours": 17,
+          "views": 885,
+          "changeType": "down",
+          "change": "2",
+          "url": "https://www.munpia.com/novel/detail/624733"
+        },
+        {
+          "rank": 16,
+          "title": "해고 후 내 양계장에 초월급 마수 알들이 배송됨",
+          "author": "[플래터]",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 15,
+          "views": 830,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/619660"
+        },
+        {
+          "rank": 17,
+          "title": "해고당했더니 빌보드 가수들이 집착하는 작곡가됨",
+          "author": "햇살쨍",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 18,
+          "views": 791,
+          "changeType": "same",
+          "change": "—",
+          "url": "https://www.munpia.com/novel/detail/621679"
+        },
+        {
+          "rank": 18,
+          "title": "늙어서 해고당한 헌터들을 회춘시켰다",
+          "author": "귀농재벌",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 7,
+          "views": 729,
+          "changeType": "down",
+          "change": "11",
+          "url": "https://www.munpia.com/novel/detail/623641"
+        },
+        {
+          "rank": 19,
+          "title": "강대국 눈치 안보고 전쟁합니다 미사일은 알아서 막으세요",
+          "author": "미친재능",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 5,
+          "views": 728,
+          "changeType": "down",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/623652"
+        },
+        {
+          "rank": 20,
+          "title": "천재배우가 색마를 숨김",
+          "author": "쏘하이",
+          "genres": [
+            "현대판타지",
+            "무협"
+          ],
+          "hours": 18,
+          "views": 706,
+          "changeType": "up",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/622982"
+        },
+        {
+          "rank": 21,
+          "title": "퇴사한 13년차 PD가 알고 보니 에이스였음",
+          "author": "윤준모",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 4,
+          "views": 654,
+          "changeType": "up",
+          "change": "11",
+          "url": "https://www.munpia.com/novel/detail/623279"
+        },
+        {
+          "rank": 22,
+          "title": "델타포스는 방송도 잘함",
+          "author": "인스톨",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 19,
+          "views": 625,
+          "changeType": "up",
+          "change": "7",
+          "url": "https://www.munpia.com/novel/detail/622225"
+        },
+        {
+          "rank": 23,
+          "title": "힐링하려고 만든 게임 속 마을이 세계적인 명소가 됨",
+          "author": "유노이아",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 17,
+          "views": 606,
+          "changeType": "same",
+          "change": "—",
+          "url": "https://www.munpia.com/novel/detail/622734"
+        },
+        {
+          "rank": 24,
+          "title": "파워볼 당첨 후 휴게소 차려서 힐링합니다",
+          "author": "연진(連進)",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 24,
+          "views": 579,
+          "changeType": "up",
+          "change": "6",
+          "url": "https://www.munpia.com/novel/detail/623896"
+        },
+        {
+          "rank": 25,
+          "title": "회귀자 전용 억만장자 지침서",
+          "author": "HBF",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 19,
+          "views": 573,
+          "changeType": "up",
+          "change": "8",
+          "url": "https://www.munpia.com/novel/detail/622327"
+        },
+        {
+          "rank": 26,
+          "title": "해고했으면 작곡은 알아서 하세요. 전 1000억 있으니",
+          "author": "한꽃",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 6,
+          "views": 565,
+          "changeType": "up",
+          "change": "8",
+          "url": "https://www.munpia.com/novel/detail/624984"
+        },
+        {
+          "rank": 27,
+          "title": "해고 후 파워볼 당첨으로 인생 역전",
+          "author": "발렌타",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 19,
+          "views": 546,
+          "changeType": "down",
+          "change": "5",
+          "url": "https://www.munpia.com/novel/detail/622150"
+        },
+        {
+          "rank": 28,
+          "title": "고향사랑에 10만원 기부했더니 비트코인 1조가 돌아왔다",
+          "author": "95스피릿",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 21,
+          "views": 546,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/623687"
+        },
+        {
+          "rank": 29,
+          "title": "회귀한 코인 재벌인 줄 모르고 아내가 이혼하자함",
+          "author": "백건우.",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 20,
+          "views": 541,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/624055"
+        },
+        {
+          "rank": 30,
+          "title": "나 혼자만 빠른무한으로 마석 캡니다",
+          "author": "후양煦揚",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 2,
+          "views": 532,
+          "changeType": "down",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/623690"
+        },
+        {
+          "rank": 31,
+          "title": "배신당한 S급 헌터가 EX급 특성으로 탑 등반",
+          "author": "카피캣",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 6,
+          "views": 528,
+          "changeType": "up",
+          "change": "27",
+          "url": "https://www.munpia.com/novel/detail/623272"
+        },
+        {
+          "rank": 32,
+          "title": "저는 지쳤으니까 한국은 알아서 지키세요",
+          "author": "오천자",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 2,
+          "views": 521,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/622322"
+        },
+        {
+          "rank": 33,
+          "title": "해고 했으니 미국은 너희가 알아서 지켜라",
+          "author": "앤비즈",
+          "genres": [
+            "판타지",
+            "현대판타지"
+          ],
+          "hours": 24,
+          "views": 509,
+          "changeType": "down",
+          "change": "8",
+          "url": "https://www.munpia.com/novel/detail/621722"
+        },
+        {
+          "rank": 34,
+          "title": "해고하셨으니 제가 준 재능은 회수할게요",
+          "author": "재귀개선",
+          "genres": [
+            "퓨전",
+            "현대판타지"
+          ],
+          "hours": 18,
+          "views": 501,
+          "changeType": "up",
+          "change": "10",
+          "url": "https://www.munpia.com/novel/detail/625056"
+        },
+        {
+          "rank": 35,
+          "title": "버려진 미국 농장으로 전세계 식량을 쥐어버림",
+          "author": "한탄경",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 22,
+          "views": 489,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/623241"
+        },
+        {
+          "rank": 36,
+          "title": "미국이 먼저 배신했으니 무너뜨려도 괜찮겠죠?",
+          "author": "브리쓰",
+          "genres": [
+            "판타지",
+            "퓨전"
+          ],
+          "hours": 21,
+          "views": 487,
+          "changeType": "down",
+          "change": "16",
+          "url": "https://www.munpia.com/novel/detail/626073"
+        },
+        {
+          "rank": 37,
+          "title": "하와이에서 보물 찾으니 거물들이 집착함",
+          "author": "지나83",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 24,
+          "views": 478,
+          "changeType": "up",
+          "change": "9",
+          "url": "https://www.munpia.com/novel/detail/622650"
+        },
+        {
+          "rank": 38,
+          "title": "탑을 나만 깰 수 있는데 해고당함",
+          "author": "므닐",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 23,
+          "views": 478,
+          "changeType": "down",
+          "change": "14",
+          "url": "https://www.munpia.com/novel/detail/623199"
+        },
+        {
+          "rank": 39,
+          "title": "폭염 세상에 나 혼자 빙결법사로 힐링 재벌",
+          "author": "필드스틱",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 18,
+          "views": 477,
+          "changeType": "down",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/623927"
+        },
+        {
+          "rank": 40,
+          "title": "월가를 뒤집어 엎은 사람은 한국의 기러기 아빠였다",
+          "author": "팥빵맨",
+          "genres": [
+            "판타지",
+            "현대판타지"
+          ],
+          "hours": 20,
+          "views": 470,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/622477"
+        },
+        {
+          "rank": 41,
+          "title": "해고당한 수리기사에 S급들이 집착함",
+          "author": "폭파중",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 15,
+          "views": 469,
+          "changeType": "up",
+          "change": "4",
+          "url": "https://www.munpia.com/novel/detail/624334"
+        },
+        {
+          "rank": 42,
+          "title": "주식 대박날 줄 모르고 해고에 이혼당하고 버림받음",
+          "author": "늬파랑",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 24,
+          "views": 465,
+          "changeType": "down",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/624988"
+        },
+        {
+          "rank": 43,
+          "title": "회귀해서 가족만 챙겼는데 인생이 술술 풀림",
+          "author": "방탄커피",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 22,
+          "views": 432,
+          "changeType": "down",
+          "change": "2",
+          "url": "https://www.munpia.com/novel/detail/622860"
+        },
+        {
+          "rank": 44,
+          "title": "이혼했으니 아내의 경험치부터 뺐겠습니다",
+          "author": "플로우77",
+          "genres": [
+            "판타지",
+            "퓨전"
+          ],
+          "hours": 21,
+          "views": 424,
+          "changeType": "up",
+          "change": "6",
+          "url": "https://www.munpia.com/novel/detail/626119"
+        },
+        {
+          "rank": 45,
+          "title": "이혼 후 비트코인 십만 개를 찾았다",
+          "author": "레테라투",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 21,
+          "views": 416,
+          "changeType": "down",
+          "change": "8",
+          "url": "https://www.munpia.com/novel/detail/626101"
+        },
+        {
+          "rank": 46,
+          "title": "해고 했으니 탑은 알아서 올라라",
+          "author": "글혼",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 14,
+          "views": 402,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/623026"
+        },
+        {
+          "rank": 47,
+          "title": "해고했으면 부작용은 알아서 감당하세요",
+          "author": "[플루토]",
+          "genres": [
+            "퓨전",
+            "현대판타지"
+          ],
+          "hours": 15,
+          "views": 397,
+          "changeType": "up",
+          "change": "42",
+          "url": "https://www.munpia.com/novel/detail/625833"
+        },
+        {
+          "rank": 48,
+          "title": "파면당한 기사가 적대국으로 가니 각성함",
+          "author": "시르베르",
+          "genres": [
+            "판타지",
+            "현대판타지"
+          ],
+          "hours": 16,
+          "views": 387,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/625185"
+        },
+        {
+          "rank": 49,
+          "title": "일하기 싫어서 퇴사 후 힐링했더니 전 세계가 주목함",
+          "author": "따상",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 13,
+          "views": 379,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/615708"
+        },
+        {
+          "rank": 50,
+          "title": "먼치킨 소환사의 탑 사용법",
+          "author": "곰대리",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 17,
+          "views": 374,
+          "changeType": "down",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/623732"
+        },
+        {
+          "rank": 51,
+          "title": "19세기 미국의 군수기업 창립자가 되었다",
+          "author": "I알자스I",
+          "genres": [
+            "대체역사",
+            "전쟁·밀리터리"
+          ],
+          "hours": 17,
+          "views": 371,
+          "changeType": "up",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/610745"
+        },
+        {
+          "rank": 52,
+          "title": "작곡 천재인 줄 몰랐는데 알아서 명곡이 나옴",
+          "author": "죽엇푹",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 16,
+          "views": 361,
+          "changeType": "down",
+          "change": "4",
+          "url": "https://www.munpia.com/novel/detail/622780"
+        },
+        {
+          "rank": 53,
+          "title": "필요없다고 쫓아냈으니 헬 난이도는 알아서 하세요",
+          "author": "글쓰는벌레",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 18,
+          "views": 343,
+          "changeType": "up",
+          "change": "17",
+          "url": "https://www.munpia.com/novel/detail/626081"
+        },
+        {
+          "rank": 54,
+          "title": "재능 농사로 만든 스킬 팝니다",
+          "author": "곰산타",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 17,
+          "views": 339,
+          "changeType": "up",
+          "change": "13",
+          "url": "https://www.munpia.com/novel/detail/622463"
+        },
+        {
+          "rank": 55,
+          "title": "천재 포수인 줄 알고 선수들이 줄을 섬",
+          "author": "페디아",
+          "genres": [
+            "스포츠",
+            "현대판타지"
+          ],
+          "hours": 18,
+          "views": 337,
+          "changeType": "up",
+          "change": "17",
+          "url": "https://www.munpia.com/novel/detail/623850"
+        },
+        {
+          "rank": 56,
+          "title": "쫓겨난 헌터협회 직원이 미국의 영웅이 됨",
+          "author": "서머멜로",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 17,
+          "views": 336,
+          "changeType": "down",
+          "change": "2",
+          "url": "https://www.munpia.com/novel/detail/623596"
+        },
+        {
+          "rank": 57,
+          "title": "퇴근했으니 탑은 알아서 관리하세요",
+          "author": "신까락",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 16,
+          "views": 321,
+          "changeType": "same",
+          "change": "—",
+          "url": "https://www.munpia.com/novel/detail/625865"
+        },
+        {
+          "rank": 58,
+          "title": "삼국지, 나 혼자 무력 255로 시작한다!",
+          "author": "최선을다해",
+          "genres": [
+            "대체역사",
+            "판타지"
+          ],
+          "hours": 20,
+          "views": 314,
+          "changeType": "up",
+          "change": "5",
+          "url": "https://www.munpia.com/novel/detail/624522"
+        },
+        {
+          "rank": 59,
+          "title": "이혼 해고 후 냥줍했더니 복권 당첨에 카페 대박남",
+          "author": "마인부유",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 5,
+          "views": 304,
+          "changeType": "down",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/622418"
+        },
+        {
+          "rank": 60,
+          "title": "길드에서 해고됐는데 얼마나 강한지 감도 안 옴",
+          "author": "연함™",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 16,
+          "views": 270,
+          "changeType": "up",
+          "change": "28",
+          "url": "https://www.munpia.com/novel/detail/627383"
+        },
+        {
+          "rank": 61,
+          "title": "21세기 영국 백작으로 살아가는 법",
+          "author": "콘페이토",
+          "genres": [
+            "퓨전",
+            "현대판타지"
+          ],
+          "hours": 15,
+          "views": 267,
+          "changeType": "up",
+          "change": "20",
+          "url": "https://www.munpia.com/novel/detail/622049"
+        },
+        {
+          "rank": 62,
+          "title": "해고 후 1조로 힐링하는데 투자가 자꾸 대박남",
+          "author": "원일더",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 2,
+          "views": 261,
+          "changeType": "down",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/622898"
+        },
+        {
+          "rank": 63,
+          "title": "천재 프로그래머는 시골에서 힐링 중",
+          "author": "켈매",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 8,
+          "views": 255,
+          "changeType": "down",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/625109"
+        },
+        {
+          "rank": 64,
+          "title": "NBA 식스맨이 돈까지 많아짐",
+          "author": "미에크",
+          "genres": [
+            "스포츠",
+            "현대판타지"
+          ],
+          "hours": 16,
+          "views": 240,
+          "changeType": "down",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/623049"
+        },
+        {
+          "rank": 65,
+          "title": "S급탱커 해고했으니 대한민국 협회는 각오 단단히 하세요",
+          "author": "MaUna",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 6,
+          "views": 220,
+          "changeType": "up",
+          "change": "8",
+          "url": "https://www.munpia.com/novel/detail/625196"
+        },
+        {
+          "rank": 66,
+          "title": "내 해골들이 노가다를 너무 잘함",
+          "author": "진강™",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 17,
+          "views": 213,
+          "changeType": "up",
+          "change": "2",
+          "url": "https://www.munpia.com/novel/detail/623629"
+        },
+        {
+          "rank": 67,
+          "title": "장희빈의 오빠로 살아남기",
+          "author": "누텔라.",
+          "genres": [
+            "대체역사",
+            "판타지"
+          ],
+          "hours": 20,
+          "views": 203,
+          "changeType": "up",
+          "change": "7",
+          "url": "https://www.munpia.com/novel/detail/623105"
+        },
+        {
+          "rank": 68,
+          "title": "해고했으면 한국은 알아서 지키세요, 힐링이나 할 거니까",
+          "author": "늬파랑",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 16,
+          "views": 195,
+          "changeType": "down",
+          "change": "4",
+          "url": "https://www.munpia.com/novel/detail/624602"
+        },
+        {
+          "rank": 69,
+          "title": "탑등반 치트키의 독점공급자가 되었다",
+          "author": "치규치규",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 2,
+          "views": 192,
+          "changeType": "down",
+          "change": "4",
+          "url": "https://www.munpia.com/novel/detail/623030"
+        },
+        {
+          "rank": 70,
+          "title": "유산으로 50억 받았는데 운이 너무 좋다",
+          "author": "쌈짱된장",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 22,
+          "views": 191,
+          "changeType": "down",
+          "change": "4",
+          "url": "https://www.munpia.com/novel/detail/622155"
+        },
+        {
+          "rank": 71,
+          "title": "유전 터져도 미국 국도변에서 카센터 운영합니다",
+          "author": "러트렐",
+          "genres": [
+            "퓨전",
+            "현대판타지"
+          ],
+          "hours": 15,
+          "views": 178,
+          "changeType": "up",
+          "change": "4",
+          "url": "https://www.munpia.com/novel/detail/621973"
+        },
+        {
+          "rank": 72,
+          "title": "퇴사하고 이탈리아로 귀농하니 내 치즈에 거물들이 줄 섬",
+          "author": "뜨끈아이스",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 19,
+          "views": 176,
+          "changeType": "up",
+          "change": "4",
+          "url": "https://www.munpia.com/novel/detail/624046"
+        },
+        {
+          "rank": 73,
+          "title": "해고된 힐러가 딜러로 대박남",
+          "author": "구채",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 6,
+          "views": 175,
+          "changeType": "down",
+          "change": "2",
+          "url": "https://www.munpia.com/novel/detail/623548"
+        },
+        {
+          "rank": 74,
+          "title": "환생한 무사는 소드마스터의 꿈을 꾸는가?",
+          "author": "글로장생.",
+          "genres": [
+            "판타지",
+            "퓨전"
+          ],
+          "hours": 14,
+          "views": 168,
+          "changeType": "up",
+          "change": "18",
+          "url": "https://www.munpia.com/novel/detail/621245"
+        },
+        {
+          "rank": 75,
+          "title": "100조 코인 지갑 열자마자 퇴사갈겼습니다",
+          "author": "매트",
+          "genres": [
+            "판타지",
+            "현대판타지"
+          ],
+          "hours": 6,
+          "views": 166,
+          "changeType": "down",
+          "change": "33",
+          "url": "https://www.munpia.com/novel/detail/623978"
+        },
+        {
+          "rank": 76,
+          "title": "혼자 살려고 샀는데 무인도가 자꾸 대박남",
+          "author": "야근중독",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 6,
+          "views": 162,
+          "changeType": "up",
+          "change": "33",
+          "url": "https://www.munpia.com/novel/detail/624080"
+        },
+        {
+          "rank": 77,
+          "title": "퇴사하려던 김 과장, 바이오 재벌이 되다",
+          "author": "엽전한냥",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 23,
+          "views": 160,
+          "changeType": "up",
+          "change": "7",
+          "url": "https://www.munpia.com/novel/detail/625635"
+        },
+        {
+          "rank": 78,
+          "title": "33333년 산 드래곤의 유산을 얻었다!",
+          "author": "고독한아재",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 16,
+          "views": 157,
+          "changeType": "down",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/625595"
+        },
+        {
+          "rank": 79,
+          "title": "스킬 흡수로 비자발적 전쟁영웅",
+          "author": "휴헤",
+          "genres": [
+            "판타지",
+            "퓨전"
+          ],
+          "hours": 2,
+          "views": 155,
+          "changeType": "up",
+          "change": "6",
+          "url": "https://www.munpia.com/novel/detail/622193"
+        },
+        {
+          "rank": 80,
+          "title": "해고당했으니 제 행운은 돌려받겠습니다",
+          "author": "단추공장",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 19,
+          "views": 154,
+          "changeType": "up",
+          "change": "14",
+          "url": "https://www.munpia.com/novel/detail/625378"
+        },
+        {
+          "rank": 81,
+          "title": "뇌절 대통령이 공산당 박살내고 전 세계를 다 씹어먹음",
+          "author": "느린손",
+          "genres": [
+            "현대판타지",
+            "대체역사"
+          ],
+          "hours": 7,
+          "views": 150,
+          "changeType": "down",
+          "change": "2",
+          "url": "https://www.munpia.com/novel/detail/623364"
+        },
+        {
+          "rank": 82,
+          "title": "해고당한 개발자가 만든 AI가 국가 재앙급임",
+          "author": "냥재",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 19,
+          "views": 144,
+          "changeType": "up",
+          "change": "5",
+          "url": "https://www.munpia.com/novel/detail/623919"
+        },
+        {
+          "rank": 83,
+          "title": "해고했으니 제가 키운 연예인들 스탯은 몰수할게요",
+          "author": "버드와칭",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 13,
+          "views": 142,
+          "changeType": "down",
+          "change": "5",
+          "url": "https://www.munpia.com/novel/detail/626653"
+        },
+        {
+          "rank": 84,
+          "title": "신내림 받았으니 알아서 찾아오세요",
+          "author": "크로마농",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 3,
+          "views": 141,
+          "changeType": "down",
+          "change": "4",
+          "url": "https://www.munpia.com/novel/detail/623444"
+        },
+        {
+          "rank": 85,
+          "title": "또라이 천재셰프를 해고했으면 뒷수습은 알아서 하세요",
+          "author": "오태혁",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 24,
+          "views": 134,
+          "changeType": "up",
+          "change": "15",
+          "url": "https://www.munpia.com/novel/detail/625413"
+        },
+        {
+          "rank": 86,
+          "title": "해고당한 네크로맨서의 미국 테마파크",
+          "author": "시공전사",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 19,
+          "views": 133,
+          "changeType": "down",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/624636"
+        },
+        {
+          "rank": 87,
+          "title": "버림받았으니 갑질 좀 할게요",
+          "author": "리케드",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 2,
+          "views": 132,
+          "changeType": "down",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/624499"
+        },
+        {
+          "rank": 88,
+          "title": "해고했으니 필살기는 하루에 한 번만 쓰세요",
+          "author": "만점",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 24,
+          "views": 125,
+          "changeType": "up",
+          "change": "37",
+          "url": "https://www.munpia.com/novel/detail/626874"
+        },
+        {
+          "rank": 89,
+          "title": "해고해 놓고 멸망까지 막아달라는 건 뭡니까",
+          "author": "크림뽕",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 19,
+          "views": 124,
+          "changeType": "up",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/626338"
+        },
+        {
+          "rank": 90,
+          "title": "해고당하고 S급 스킬 317개 회수했습니다만 문제라도?",
+          "author": "코어통견",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 19,
+          "views": 121,
+          "changeType": "up",
+          "change": "21",
+          "url": "https://www.munpia.com/novel/detail/626489"
+        },
+        {
+          "rank": 91,
+          "title": "해고당한 셰프가 메이저리거들을 잘 먹임",
+          "author": "4.Molina",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 19,
+          "views": 120,
+          "changeType": "up",
+          "change": "2",
+          "url": "https://www.munpia.com/novel/detail/622604"
+        },
+        {
+          "rank": 92,
+          "title": "나를 제명한 의사협회가 내 신약이 필요해짐",
+          "author": "크로노크",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 1,
+          "views": 119,
+          "changeType": "up",
+          "change": "15",
+          "url": "https://www.munpia.com/novel/detail/623671"
+        },
+        {
+          "rank": 93,
+          "title": "폐가를 샀는데 지하에 초호화 쉘터가 있었다",
+          "author": "웹소툰",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 18,
+          "views": 117,
+          "changeType": "up",
+          "change": "5",
+          "url": "https://www.munpia.com/novel/detail/625426"
+        },
+        {
+          "rank": 94,
+          "title": "봉쇄된 서울 아포칼립스에서 나만 공간이동함",
+          "author": "육개장.",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 24,
+          "views": 109,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/624659"
+        },
+        {
+          "rank": 95,
+          "title": "해고당한 헌터가 귀촌했더니 거물들이 몰려옴",
+          "author": "참새친구",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 19,
+          "views": 107,
+          "changeType": "up",
+          "change": "4",
+          "url": "https://www.munpia.com/novel/detail/623557"
+        },
+        {
+          "rank": 96,
+          "title": "아포칼립스 되기 전 미사일 기지부터 털었다",
+          "author": "글력",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 16,
+          "views": 106,
+          "changeType": "down",
+          "change": "5",
+          "url": "https://www.munpia.com/novel/detail/623366"
+        },
+        {
+          "rank": 97,
+          "title": "인간쓰레기를 보물로 바꾸는 연금술사",
+          "author": "토이카",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 7,
+          "views": 105,
+          "changeType": "up",
+          "change": "44",
+          "url": "https://www.munpia.com/novel/detail/624824"
+        },
+        {
+          "rank": 98,
+          "title": "PC방 말아먹고 캔 비트코인이 40만 개였다",
+          "author": "쓸쓸한배",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 20,
+          "views": 105,
+          "changeType": "up",
+          "change": "14",
+          "url": "https://www.munpia.com/novel/detail/624670"
+        },
+        {
+          "rank": 99,
+          "title": "해고했으면 세상은 니들이 지키세요",
+          "author": "루리나",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 2,
+          "views": 104,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/623802"
+        },
+        {
+          "rank": 100,
+          "title": "해고했으니 숏몰빵합니다. 부도는 알아서 막으세요",
+          "author": "한탄경",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 22,
+          "views": 104,
+          "changeType": "up",
+          "change": "62",
+          "url": "https://www.munpia.com/novel/detail/624930"
+        },
+        {
+          "rank": 101,
+          "title": "회귀한 월가 전설인 줄 모르고 해고당했다",
+          "author": "참맛글",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 5,
+          "views": 103,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/623734"
+        },
+        {
+          "rank": 102,
+          "title": "아포칼립스에서 나 혼자 힐링 셸터를 운영합니다",
+          "author": "농어촌작가",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 23,
+          "views": 102,
+          "changeType": "down",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/622867"
+        },
+        {
+          "rank": 103,
+          "title": "중세 게임 속 영주가 너무 유능함",
+          "author": "시인단테",
+          "genres": [
+            "판타지",
+            "퓨전"
+          ],
+          "hours": 16,
+          "views": 101,
+          "changeType": "down",
+          "change": "8",
+          "url": "https://www.munpia.com/novel/detail/623269"
+        },
+        {
+          "rank": 104,
+          "title": "해고했으면 보스는 알아서 잡으세요",
+          "author": "해고냥이",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 18,
+          "views": 98,
+          "changeType": "up",
+          "change": "25",
+          "url": "https://www.munpia.com/novel/detail/625566"
+        },
+        {
+          "rank": 105,
+          "title": "사이버펑크의 슈퍼히어로는 퇴근하고 싶다",
+          "author": "편곤",
+          "genres": [
+            "판타지",
+            "SF"
+          ],
+          "hours": 21,
+          "views": 97,
+          "changeType": "down",
+          "change": "9",
+          "url": "https://www.munpia.com/novel/detail/621323"
+        },
+        {
+          "rank": 106,
+          "title": "해고당한 마취과 의사가 신의손 본체였다",
+          "author": "일광자",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 24,
+          "views": 97,
+          "changeType": "up",
+          "change": "7",
+          "url": "https://www.munpia.com/novel/detail/624601"
+        },
+        {
+          "rank": 107,
+          "title": "해고시킨 의사가 자꾸만 거물이 되어간다",
+          "author": "글택",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 19,
+          "views": 97,
+          "changeType": "up",
+          "change": "21",
+          "url": "https://www.munpia.com/novel/detail/623823"
+        },
+        {
+          "rank": 108,
+          "title": "해고당하고 차린 백반집에 거물들이 줄 섬",
+          "author": "[덕우]",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 24,
+          "views": 94,
+          "changeType": "up",
+          "change": "12",
+          "url": "https://www.munpia.com/novel/detail/624268"
+        },
+        {
+          "rank": 109,
+          "title": "판권은 내꺼니까 방송국은 알아서 지키세요",
+          "author": "하몽크래커",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 23,
+          "views": 92,
+          "changeType": "up",
+          "change": "6",
+          "url": "https://www.munpia.com/novel/detail/624672"
+        },
+        {
+          "rank": 110,
+          "title": "삼국지: 원가만 사세삼공이냐?",
+          "author": "수산업자",
+          "genres": [
+            "대체역사",
+            "판타지"
+          ],
+          "hours": 21,
+          "views": 92,
+          "changeType": "up",
+          "change": "25",
+          "url": "https://www.munpia.com/novel/detail/626208"
+        },
+        {
+          "rank": 111,
+          "title": "귀환했더니 내가 유일한 S급이었다",
+          "author": "준시최",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 13,
+          "views": 91,
+          "changeType": "down",
+          "change": "8",
+          "url": "https://www.munpia.com/novel/detail/622181"
+        },
+        {
+          "rank": 112,
+          "title": "공약대로 했을 뿐인데 역대급 대통령이 됨",
+          "author": "연무(煙霧)",
+          "genres": [
+            "대체역사",
+            "일반소설"
+          ],
+          "hours": 7,
+          "views": 91,
+          "changeType": "up",
+          "change": "34",
+          "url": "https://www.munpia.com/novel/detail/623871"
+        },
+        {
+          "rank": 113,
+          "title": "절대은신 유령짐꾼은 미궁이 너무 쉽다",
+          "author": "제갈근철",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 22,
+          "views": 90,
+          "changeType": "up",
+          "change": "4",
+          "url": "https://www.munpia.com/novel/detail/624787"
+        },
+        {
+          "rank": 114,
+          "title": "해고당한 무림맹주가 중세판타지에서 무공으로 휩쓸고 다님",
+          "author": "단군하부지",
+          "genres": [
+            "무협",
+            "판타지"
+          ],
+          "hours": 23,
+          "views": 89,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/620438"
+        },
+        {
+          "rank": 115,
+          "title": "로또 20억 당첨됐더니 하는 일마다 대박남",
+          "author": "점군이",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 6,
+          "views": 87,
+          "changeType": "down",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/621729"
+        },
+        {
+          "rank": 116,
+          "title": "선협에서 방치형 게임을 숨김",
+          "author": "선인모드",
+          "genres": [
+            "무협",
+            "퓨전"
+          ],
+          "hours": 20,
+          "views": 87,
+          "changeType": "up",
+          "change": "27",
+          "url": "https://www.munpia.com/novel/detail/626187"
+        },
+        {
+          "rank": 117,
+          "title": "간판 예능 만들어줬더니 해고당함",
+          "author": "진필.",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 6,
+          "views": 85,
+          "changeType": "up",
+          "change": "4",
+          "url": "https://www.munpia.com/novel/detail/624546"
+        },
+        {
+          "rank": 118,
+          "title": "이혼해고후 국가권력급 초지능을 각성했다",
+          "author": "리얼탄산",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 22,
+          "views": 84,
+          "changeType": "up",
+          "change": "70",
+          "url": "https://www.munpia.com/novel/detail/624395"
+        },
+        {
+          "rank": 119,
+          "title": "부르봉이 근대 프랑스를 정상화함",
+          "author": "여운(餘韻)",
+          "genres": [
+            "대체역사",
+            "판타지"
+          ],
+          "hours": 18,
+          "views": 84,
+          "changeType": "up",
+          "change": "5",
+          "url": "https://www.munpia.com/novel/detail/623396"
+        },
+        {
+          "rank": 120,
+          "title": "국가 부도 365일 전, 재벌 회장이 회귀했다",
+          "author": "준강(俊剛)",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 4,
+          "views": 83,
+          "changeType": "down",
+          "change": "51",
+          "url": "https://www.munpia.com/novel/detail/624298"
+        },
+        {
+          "rank": 121,
+          "title": "중세의 재앙급 용병이 되었다",
+          "author": "MetalSlime",
+          "genres": [
+            "판타지",
+            "퓨전"
+          ],
+          "hours": 20,
+          "views": 83,
+          "changeType": "down",
+          "change": "11",
+          "url": "https://www.munpia.com/novel/detail/621883"
+        },
+        {
+          "rank": 122,
+          "title": "해고하셨으니 행운 버프 회수합니다",
+          "author": "게블",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 23,
+          "views": 83,
+          "changeType": "down",
+          "change": "14",
+          "url": "https://www.munpia.com/novel/detail/624929"
+        },
+        {
+          "rank": 123,
+          "title": "살인자 , 비트코인 대재벌",
+          "author": "팥빵맨",
+          "genres": [
+            "판타지",
+            "현대판타지"
+          ],
+          "hours": 3,
+          "views": 81,
+          "changeType": "up",
+          "change": "15",
+          "url": "https://www.munpia.com/novel/detail/624793"
+        },
+        {
+          "rank": 124,
+          "title": "초월급 융합 능력으로 헬난이도 탑을 씹어먹음",
+          "author": "설필",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 24,
+          "views": 81,
+          "changeType": "up",
+          "change": "23",
+          "url": "https://www.munpia.com/novel/detail/625401"
+        },
+        {
+          "rank": 125,
+          "title": "미국 포도밭에서 와인 만드니까 달러가 쏟아짐",
+          "author": "페이지원",
+          "genres": [
+            "현대판타지",
+            "일반소설"
+          ],
+          "hours": 19,
+          "views": 79,
+          "changeType": "up",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/622992"
+        },
+        {
+          "rank": 126,
+          "title": "블랙기업에서 쫓겨난 S급 헌터는 나홀로 던전을 휩씁니다",
+          "author": "펭귄맨8417",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 17,
+          "views": 78,
+          "changeType": "down",
+          "change": "8",
+          "url": "https://www.munpia.com/novel/detail/622997"
+        },
+        {
+          "rank": 127,
+          "title": "알아서 지키라길래 핵무장합니다",
+          "author": "꼬노네",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 6,
+          "views": 77,
+          "changeType": "down",
+          "change": "4",
+          "url": "https://www.munpia.com/novel/detail/627371"
+        },
+        {
+          "rank": 128,
+          "title": "버림받은 E급 짐꾼, 회귀해 최초(EX)를 독식함",
+          "author": "기세(氣勢)",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 19,
+          "views": 76,
+          "changeType": "up",
+          "change": "23",
+          "url": "https://www.munpia.com/novel/detail/624937"
+        },
+        {
+          "rank": 129,
+          "title": "EX급 포식 능력을 각성했다.",
+          "author": "잔나비V",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 7,
+          "views": 74,
+          "changeType": "up",
+          "change": "7",
+          "url": "https://www.munpia.com/novel/detail/623500"
+        },
+        {
+          "rank": 130,
+          "title": "문종을 죽인 어의가 되었다",
+          "author": "일광자",
+          "genres": [
+            "대체역사",
+            "드라마"
+          ],
+          "hours": 24,
+          "views": 74,
+          "changeType": "up",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/624300"
+        },
+        {
+          "rank": 131,
+          "title": "해고당하고 싶은 차관인데 IMF를 막아버림",
+          "author": "김장대전",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 2,
+          "views": 73,
+          "changeType": "up",
+          "change": "30",
+          "url": "https://www.munpia.com/novel/detail/624141"
+        },
+        {
+          "rank": 132,
+          "title": "FA대박 포수가 리그를 폭격함",
+          "author": "아카디아",
+          "genres": [
+            "스포츠",
+            "현대판타지"
+          ],
+          "hours": 17,
+          "views": 72,
+          "changeType": "up",
+          "change": "41",
+          "url": "https://www.munpia.com/novel/detail/626910"
+        },
+        {
+          "rank": 133,
+          "title": "폐업했으니까 S급 무기는 알아서 만드세요",
+          "author": "이소파",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 16,
+          "views": 72,
+          "changeType": "down",
+          "change": "6",
+          "url": "https://www.munpia.com/novel/detail/625894"
+        },
+        {
+          "rank": 134,
+          "title": "당신의 불행을 포인트로 정산해드립니다.",
+          "author": "민땡",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 6,
+          "views": 71,
+          "changeType": "down",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/622970"
+        },
+        {
+          "rank": 135,
+          "title": "해고했으면 무기는 알아서 고치세요",
+          "author": "자극맨",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 24,
+          "views": 70,
+          "changeType": "down",
+          "change": "5",
+          "url": "https://www.munpia.com/novel/detail/622410"
+        },
+        {
+          "rank": 136,
+          "title": "일본제국의 주인이 전주 이씨임",
+          "author": "Merkava",
+          "genres": [
+            "대체역사",
+            "현대판타지"
+          ],
+          "hours": 5,
+          "views": 70,
+          "changeType": "down",
+          "change": "20",
+          "url": "https://www.munpia.com/novel/detail/622720"
+        },
+        {
+          "rank": 137,
+          "title": "선협에서 멈춘시간 55500년을 얻었다",
+          "author": "관우(觀雨)",
+          "genres": [
+            "무협",
+            "판타지"
+          ],
+          "hours": 21,
+          "views": 69,
+          "changeType": "up",
+          "change": "23",
+          "url": "https://www.munpia.com/novel/detail/623114"
+        },
+        {
+          "rank": 138,
+          "title": "선협에서 만보낭을 숨김",
+          "author": "88진학",
+          "genres": [
+            "무협",
+            "퓨전"
+          ],
+          "hours": 21,
+          "views": 69,
+          "changeType": "up",
+          "change": "17",
+          "url": "https://www.munpia.com/novel/detail/625409"
+        },
+        {
+          "rank": 139,
+          "title": "퇴사하며 떠안은 반도체 칩을 세계 1등 기업이 탐낸다",
+          "author": "레드초콜릿",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 21,
+          "views": 67,
+          "changeType": "up",
+          "change": "5",
+          "url": "https://www.munpia.com/novel/detail/625187"
+        },
+        {
+          "rank": 140,
+          "title": "추방했으면 일본은 알아서 지키세요",
+          "author": "릴리프현",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 6,
+          "views": 67,
+          "changeType": "same",
+          "change": "—",
+          "url": "https://www.munpia.com/novel/detail/625501"
+        },
+        {
+          "rank": 141,
+          "title": "해고했으니 다 까발릴게요",
+          "author": "레테라투",
+          "genres": [
+            "판타지",
+            "퓨전"
+          ],
+          "hours": 20,
+          "views": 67,
+          "changeType": "up",
+          "change": "8",
+          "url": "https://www.munpia.com/novel/detail/626811"
+        },
+        {
+          "rank": 142,
+          "title": "해고당한 마사지사는 신의 손을 가졌다",
+          "author": "mirtail",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 7,
+          "views": 66,
+          "changeType": "up",
+          "change": "11",
+          "url": "https://www.munpia.com/novel/detail/622881"
+        },
+        {
+          "rank": 143,
+          "title": "느그나라는 너희끼리 지키세요",
+          "author": "횬타이",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 21,
+          "views": 66,
+          "changeType": "up",
+          "change": "36",
+          "url": "https://www.munpia.com/novel/detail/626530"
+        },
+        {
+          "rank": 144,
+          "title": "선협에서 심마 면역을 숨김",
+          "author": "존매",
+          "genres": [
+            "무협",
+            "퓨전"
+          ],
+          "hours": 18,
+          "views": 64,
+          "changeType": "up",
+          "change": "25",
+          "url": "https://www.munpia.com/novel/detail/624891"
+        },
+        {
+          "rank": 145,
+          "title": "해고돼서 재해 뽑습니다",
+          "author": "양승훈",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 19,
+          "views": 63,
+          "changeType": "down",
+          "change": "6",
+          "url": "https://www.munpia.com/novel/detail/623179"
+        },
+        {
+          "rank": 146,
+          "title": "무림맹에서 무공 연구하는데 거물들이 집착함",
+          "author": "절묘호사",
+          "genres": [
+            "무협",
+            "퓨전"
+          ],
+          "hours": 19,
+          "views": 63,
+          "changeType": "down",
+          "change": "12",
+          "url": "https://www.munpia.com/novel/detail/623041"
+        },
+        {
+          "rank": 147,
+          "title": "탑에서 캠핑했더니 거물들이 찾아옴",
+          "author": "도의지",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 19,
+          "views": 63,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/623611"
+        },
+        {
+          "rank": 148,
+          "title": "추방당했으니, 나눠준 힐 전부 회수합니다",
+          "author": "곰슈",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 21,
+          "views": 63,
+          "changeType": "up",
+          "change": "44",
+          "url": "https://www.munpia.com/novel/detail/627016"
+        },
+        {
+          "rank": 149,
+          "title": "미국에서 해고당하고 1조 복권 터졌다",
+          "author": "주맛사탕",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 4,
+          "views": 60,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/626234"
+        },
+        {
+          "rank": 150,
+          "title": "나만 천사의 언어가 들린다",
+          "author": "피너피넛",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 7,
+          "views": 58,
+          "changeType": "up",
+          "change": "8",
+          "url": "https://www.munpia.com/novel/detail/623340"
+        },
+        {
+          "rank": 151,
+          "title": "떡락할 유비가 집착함",
+          "author": "초선택자",
+          "genres": [
+            "대체역사",
+            "판타지"
+          ],
+          "hours": 20,
+          "views": 58,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/621303"
+        },
+        {
+          "rank": 152,
+          "title": "999레벨로 탑 99개 깼더니 다시 1층이랍니다",
+          "author": "명도파민",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 16,
+          "views": 58,
+          "changeType": "up",
+          "change": "24",
+          "url": "https://www.munpia.com/novel/detail/625739"
+        },
+        {
+          "rank": 153,
+          "title": "해고 후 전능한 마법사로 각성! 지구는 알아서 지키세요",
+          "author": "슈퍼밴드",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 24,
+          "views": 57,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/627734"
+        },
+        {
+          "rank": 154,
+          "title": "증권회사 다니는 박대리는 너무 유능하다",
+          "author": "서사의정원",
+          "genres": [
+            "판타지",
+            "현대판타지"
+          ],
+          "hours": 16,
+          "views": 56,
+          "changeType": "down",
+          "change": "6",
+          "url": "https://www.munpia.com/novel/detail/624492"
+        },
+        {
+          "rank": 155,
+          "title": "회귀했으니 인터넷은 이제 제 겁니다",
+          "author": "Guybrush",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 2,
+          "views": 55,
+          "changeType": "up",
+          "change": "20",
+          "url": "https://www.munpia.com/novel/detail/624128"
+        },
+        {
+          "rank": 156,
+          "title": "위자료로 110조 받았는데 몰래 숨어서 갈빗집 합니다",
+          "author": "힐링예찬",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 14,
+          "views": 55,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/627094"
+        },
+        {
+          "rank": 157,
+          "title": "상속받은 야산 속 벙커에 무기고가 있다",
+          "author": "반달곰81",
+          "genres": [
+            "현대판타지",
+            "SF"
+          ],
+          "hours": 23,
+          "views": 54,
+          "changeType": "up",
+          "change": "8",
+          "url": "https://www.munpia.com/novel/detail/625749"
+        },
+        {
+          "rank": 158,
+          "title": "쿠팡은 저만 되니 빙하기는 알아서 버티세요",
+          "author": "챠슈",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 19,
+          "views": 52,
+          "changeType": "down",
+          "change": "2",
+          "url": "https://www.munpia.com/novel/detail/624718"
+        },
+        {
+          "rank": 159,
+          "title": "무림맹 무사는 퇴사후, 파이어족",
+          "author": "컨트리셰프",
+          "genres": [
+            "무협",
+            "퓨전"
+          ],
+          "hours": 14,
+          "views": 52,
+          "changeType": "up",
+          "change": "19",
+          "url": "https://www.munpia.com/novel/detail/625023"
+        },
+        {
+          "rank": 160,
+          "title": "해고당한 보석 감정사가 경매에서 100억짜리만 주움",
+          "author": "아이아이엔",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 21,
+          "views": 52,
+          "changeType": "up",
+          "change": "6",
+          "url": "https://www.munpia.com/novel/detail/625424"
+        },
+        {
+          "rank": 161,
+          "title": "규격 외 등급 초각성으로 탑 등반",
+          "author": "크림뽕",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 21,
+          "views": 51,
+          "changeType": "down",
+          "change": "24",
+          "url": "https://www.munpia.com/novel/detail/624240"
+        },
+        {
+          "rank": 162,
+          "title": "해고 통보받은 날, 회사 블라인드의 작성자가 보였다",
+          "author": "수뿔",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 20,
+          "views": 48,
+          "changeType": "down",
+          "change": "40",
+          "url": "https://www.munpia.com/novel/detail/622809"
+        },
+        {
+          "rank": 163,
+          "title": "해고했으면 미래는 알아서 확인하세요",
+          "author": "연어캔",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 16,
+          "views": 48,
+          "changeType": "up",
+          "change": "8",
+          "url": "https://www.munpia.com/novel/detail/626264"
+        },
+        {
+          "rank": 164,
+          "title": "내 1레벨 스킬들이 너무 강함",
+          "author": "에바트리체",
+          "genres": [
+            "퓨전",
+            "현대판타지"
+          ],
+          "hours": 17,
+          "views": 47,
+          "changeType": "up",
+          "change": "8",
+          "url": "https://www.munpia.com/novel/detail/623831"
+        },
+        {
+          "rank": 165,
+          "title": "대통령이 검사와 대화?, 그냥, 국정원장 불러!",
+          "author": "바보데미안",
+          "genres": [
+            "판타지",
+            "대체역사"
+          ],
+          "hours": 4,
+          "views": 46,
+          "changeType": "down",
+          "change": "33",
+          "url": "https://www.munpia.com/novel/detail/625852"
+        },
+        {
+          "rank": 166,
+          "title": "중졸 배달맨! 서울 땅 다 내꺼!",
+          "author": "상상너머",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 7,
+          "views": 45,
+          "changeType": "up",
+          "change": "11",
+          "url": "https://www.munpia.com/novel/detail/623935"
+        },
+        {
+          "rank": 167,
+          "title": "등록금 털어 영화에 투자했더니 충무로 재벌됨",
+          "author": "꼬노네",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 17,
+          "views": 45,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/625186"
+        },
+        {
+          "rank": 168,
+          "title": "해고 했으니까 은퇴합니다. 신점은 알아서 보세요",
+          "author": "펜리힐드",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 24,
+          "views": 45,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/627591"
+        },
+        {
+          "rank": 169,
+          "title": "100만 원에 산 폐던전이 인류 최후의 방주였다",
+          "author": "폰루겔",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 17,
+          "views": 44,
+          "changeType": "up",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/625357"
+        },
+        {
+          "rank": 170,
+          "title": "고졸 망나니가 돈이 너무 많음",
+          "author": "전장범",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 2,
+          "views": 43,
+          "changeType": "up",
+          "change": "11",
+          "url": "https://www.munpia.com/novel/detail/626850"
+        },
+        {
+          "rank": 171,
+          "title": "인조가 되었는데 남한산성이 너무 쉬움",
+          "author": "브루마블",
+          "genres": [
+            "대체역사"
+          ],
+          "hours": 19,
+          "views": 43,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/624971"
+        },
+        {
+          "rank": 172,
+          "title": "천살성이 회귀함",
+          "author": "블루티풀",
+          "genres": [
+            "무협",
+            "판타지"
+          ],
+          "hours": 19,
+          "views": 42,
+          "changeType": "down",
+          "change": "4",
+          "url": "https://www.munpia.com/novel/detail/626440"
+        },
+        {
+          "rank": 173,
+          "title": "퇴직금 대신 받은 낚시터에 재벌들이 줄을 섰다",
+          "author": "아이아이엔",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 6,
+          "views": 42,
+          "changeType": "up",
+          "change": "9",
+          "url": "https://www.munpia.com/novel/detail/623110"
+        },
+        {
+          "rank": 174,
+          "title": "은퇴당한 헌터가 S급 약초밭을 숨김",
+          "author": "사제락",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 20,
+          "views": 42,
+          "changeType": "up",
+          "change": "9",
+          "url": "https://www.munpia.com/novel/detail/626851"
+        },
+        {
+          "rank": 175,
+          "title": "1할짜리 포수라고 버렸으면 투수는 알아서 키우세요",
+          "author": "백원만s",
+          "genres": [
+            "스포츠",
+            "현대판타지"
+          ],
+          "hours": 14,
+          "views": 42,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/627644"
+        },
+        {
+          "rank": 176,
+          "title": "영웅 안 합니다, 알아서 지키세요",
+          "author": "도도한강동",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 21,
+          "views": 42,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/625921"
+        },
+        {
+          "rank": 177,
+          "title": "검술명가 장남의 귀환",
+          "author": "멍멍킴",
+          "genres": [
+            "판타지"
+          ],
+          "hours": 24,
+          "views": 41,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/621912"
+        },
+        {
+          "rank": 178,
+          "title": "로또 당첨됐으니 시골에서 쉬겠습니다",
+          "author": "포롱새",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 19,
+          "views": 41,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/623918"
+        },
+        {
+          "rank": 179,
+          "title": "해고당한 비품관리자는 EX급 건물주였다",
+          "author": "김바삭",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 17,
+          "views": 41,
+          "changeType": "up",
+          "change": "6",
+          "url": "https://www.munpia.com/novel/detail/626379"
+        },
+        {
+          "rank": 180,
+          "title": "스페이스 마린을 원했지만, 다른 종족이 알아서 싸운다.",
+          "author": "레드풋",
+          "genres": [
+            "퓨전",
+            "판타지"
+          ],
+          "hours": 16,
+          "views": 40,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/625500"
+        },
+        {
+          "rank": 181,
+          "title": "마계의 도파민 중독자",
+          "author": "박제후",
+          "genres": [
+            "판타지",
+            "퓨전"
+          ],
+          "hours": 24,
+          "views": 40,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/623035"
+        },
+        {
+          "rank": 182,
+          "title": "생방송 켰더니 놈들의 치부가 자막으로 뜬다",
+          "author": "무성(無聲)",
+          "genres": [
+            "현대판타지",
+            "일반소설"
+          ],
+          "hours": 5,
+          "views": 39,
+          "changeType": "up",
+          "change": "18",
+          "url": "https://www.munpia.com/novel/detail/624963"
+        },
+        {
+          "rank": 183,
+          "title": "해고 후 망나니 미국 대통령으로 빙의했다",
+          "author": "배천",
+          "genres": [
+            "대체역사",
+            "현대판타지"
+          ],
+          "hours": 23,
+          "views": 38,
+          "changeType": "up",
+          "change": "1",
+          "url": "https://www.munpia.com/novel/detail/626381"
+        },
+        {
+          "rank": 184,
+          "title": "천재 과학자의 수선은 특별하다",
+          "author": "최뚝",
+          "genres": [
+            "무협",
+            "퓨전"
+          ],
+          "hours": 23,
+          "views": 38,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/625150"
+        },
+        {
+          "rank": 185,
+          "title": "해고당한 짐꾼이 경험치 1,000배 대마법사였다",
+          "author": "진독자",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 7,
+          "views": 37,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/625875"
+        },
+        {
+          "rank": 186,
+          "title": "로또 1등도 콜센터 출근합니다.",
+          "author": "덤피",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 22,
+          "views": 37,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/624267"
+        },
+        {
+          "rank": 187,
+          "title": "1982",
+          "author": "팥고당",
+          "genres": [
+            "현대판타지"
+          ],
+          "hours": 20,
+          "views": 37,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/626625"
+        },
+        {
+          "rank": 188,
+          "title": "우리의 회귀를 이순신에게 알리지 마라",
+          "author": "이소파",
+          "genres": [
+            "대체역사"
+          ],
+          "hours": 22,
+          "views": 37,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/626764"
+        },
+        {
+          "rank": 189,
+          "title": "해고했으면 종말은 알아서 막으세요",
+          "author": "재담온",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 23,
+          "views": 36,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/627500"
+        },
+        {
+          "rank": 190,
+          "title": "해고 후 로또 맞고 인생 역전",
+          "author": "피자호빵",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 3,
+          "views": 35,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/623106"
+        },
+        {
+          "rank": 191,
+          "title": "선협에서 고아들 밥 좀 먹였더니 천하제일 종문이 됨",
+          "author": "빌라",
+          "genres": [
+            "무협",
+            "퓨전"
+          ],
+          "hours": 16,
+          "views": 35,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/626342"
+        },
+        {
+          "rank": 192,
+          "title": "아포칼립스 전에 만능 냉장고를 얻었다",
+          "author": "[이태화]",
+          "genres": [
+            "현대판타지",
+            "퓨전"
+          ],
+          "hours": 20,
+          "views": 35,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/625948"
+        },
+        {
+          "rank": 193,
+          "title": "대한제국 황제가 도망쳐서 내가 즉위함",
+          "author": "장면수집가",
+          "genres": [
+            "대체역사",
+            "현대판타지"
+          ],
+          "hours": 24,
+          "views": 35,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/623393"
+        },
+        {
+          "rank": 194,
+          "title": "절대 들키지 않는 국정원 블랙요원",
+          "author": "코다",
+          "genres": [
+            "현대판타지",
+            "무협"
+          ],
+          "hours": 18,
+          "views": 35,
+          "changeType": "new",
+          "change": "NEW",
+          "url": "https://www.munpia.com/novel/detail/627832"
+        },
+        {
+          "rank": 195,
+          "title": "14조 졸부가 되었다.",
+          "author": "네레우스",
+          "genres": [
+            "현대판타지",
+            "드라마"
+          ],
+          "hours": 2,
+          "views": 34,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/626398"
+        },
+        {
+          "rank": 196,
+          "title": "전직 노가다꾼이 전쟁을 너무 잘함",
+          "author": "조가치",
+          "genres": [
+            "판타지"
+          ],
+          "hours": 20,
+          "views": 34,
+          "changeType": "up",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/617069"
+        },
+        {
+          "rank": 197,
+          "title": "대학원생인 내가 조조군의 일등 책사",
+          "author": "찾는꽃",
+          "genres": [
+            "대체역사"
+          ],
+          "hours": 6,
+          "views": 34,
+          "changeType": "down",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/623703"
+        },
+        {
+          "rank": 198,
+          "title": "즉사기 들고 아포칼립스 속으로",
+          "author": "희나리T",
+          "genres": [
+            "현대판타지",
+            "판타지"
+          ],
+          "hours": 17,
+          "views": 34,
+          "changeType": "down",
+          "change": "2",
+          "url": "https://www.munpia.com/novel/detail/627467"
+        },
+        {
+          "rank": 199,
+          "title": "해고당한 기사는 황실의 데릴사위",
+          "author": "방구석용사",
+          "genres": [
+            "판타지",
+            "퓨전"
+          ],
+          "hours": 2,
+          "views": 33,
+          "changeType": "down",
+          "change": "13",
+          "url": "https://www.munpia.com/novel/detail/625584"
+        },
+        {
+          "rank": 200,
+          "title": "해고당하고 EX급 무공서 제작 각성함",
+          "author": "자까떼껄룩",
+          "genres": [
+            "무협",
+            "현대판타지"
+          ],
+          "hours": 2,
+          "views": 33,
+          "changeType": "down",
+          "change": "3",
+          "url": "https://www.munpia.com/novel/detail/625893"
+        }
+      ]
+    }
+  ]
+}
