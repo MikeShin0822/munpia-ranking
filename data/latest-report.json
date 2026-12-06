@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T12:33:32+09:00",
-  "date": "2026-12-05",
-  "previousDate": "2026-12-04",
+  "generatedAt": "2026-12-06T12:09:36+09:00",
+  "date": "2026-12-06",
+  "previousDate": "2026-12-05",
   "categories": {
     "free_today": {
       "label": "무료 베스트",
       "status": "failed",
       "count": 0,
-      "collectedAt": "2026-12-05T12:33:32+09:00",
+      "collectedAt": "2026-12-06T12:09:36+09:00",
       "collectionDate": null,
       "source": "https://mm.munpia.com/?ajx=1&menu=best&action=list&section=today&keyword=&page=1",
       "error": "1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음",
@@ -22,7 +22,7 @@
       "label": "유료 베스트",
       "status": "failed",
       "count": 0,
-      "collectedAt": "2026-12-05T12:33:32+09:00",
+      "collectedAt": "2026-12-06T12:09:36+09:00",
       "collectionDate": null,
       "source": "https://mm.munpia.com/?ajx=1&menu=best&action=list&section=plsa.eachtoday&keyword=&page=1",
       "error": "1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음",
@@ -37,235 +37,211 @@
       "label": "선독점 베스트",
       "status": "complete",
       "count": 30,
-      "collectedAt": "2026-12-05T12:33:32+09:00",
+      "collectedAt": "2026-12-06T12:09:36+09:00",
       "collectionDate": null,
       "source": "https://www.munpia.com/best/plsa.exclusive-eachtoday",
       "error": null,
       "top30": [
         "퇴사 당했는데 파워볼 당첨되어 미국에서 호텔영업합니다",
         "소비에트가 쓰러지지 않아!",
-        "내 훈수 한 번에 월클들의 고질병이 고쳐짐",
         "전쟁이 싫어서 국방력에 올인했더니 전 세계가 벌벌 떰",
         "버림받은 단장이 라이벌팀의 구세주가 되었다",
-        "반강제적 제국주의자",
         "주식옵션으로 대박났지만 동네에서 슈퍼합니다",
-        "NBA의 폭군이 되었다",
-        "나 혼자 마법사인데 탑 등반",
-        "헌터님 저한테 덤비면 즉사합니다",
         "막장드라마의 엔딩에 빙의했다",
-        "즉사기 들고 무림에 떨어지다",
-        "별 그리는 그림 천재",
-        "범죄 미드 속 경찰은 오늘도 죽지 않는다",
-        "판초우의의 마법사",
-        "병원 최고 의사인 줄 모르고 버림받음",
-        "평범한 줄 알았는데 규격 외 천재였다",
-        "12살 소년공인데 대문호로 착각당했다",
-        "예능신 강림한 방송천재가 돈을 쓸어담음",
-        "중세 영주로 살아남기",
         "고려에서 치트 없이 문명합니다",
-        "중세 이단왕이 발전을 너무 잘함",
-        "오스만은 로마다",
-        "시간 정지 능력으로 탑 등반",
+        "헌터님 저한테 덤비면 즉사합니다",
+        "예능신 강림한 방송천재가 돈을 쓸어담음",
+        "병원 최고 의사인 줄 모르고 버림받음",
         "버림받은 영웅의 아들이 전능한 힘을 각성함",
-        "17세기 스페인에서 귀농합니다.",
         "전역하는 날 북한군이 쳐들어왔다",
+        "별 그리는 그림 천재",
+        "17세기 스페인에서 귀농합니다.",
+        "12살 소년공인데 대문호로 착각당했다",
         "미국 국세청 말단인데, 온갖 거물들이 나를 두려워함",
-        "만주 군벌이 한국인을 숨김",
-        "주인공이 1층에서 안 올라감"
+        "허난설헌의 남편이 되었다?",
+        "1957년, 식모는 아공간을 숨겼다",
+        "고물로 만능이 되어버림",
+        "러시아 황제가 독재를 너무 잘함",
+        "공돌이가 LA에서 비행기 만드는 이야기",
+        "주인공이 1층에서 안 올라감",
+        "19세기 대영제국에서 K-빵집으로 대박남",
+        "29살 시장이 도시를 너무 잘 키움",
+        "회장님, 신점 보시려면 줄부터 서세요",
+        "할아버지 일을 물려받았더니 거물들이 몰려옴",
+        "퓨전펑크의 멍게가 되었다",
+        "아버지 밭 아래 초호화 쉘터가 있었다",
+        "신내림 받은 조연은 소소하게 산다",
+        "회귀한 김대리는 속마음이 들린다"
       ],
       "changes": {
         "entered": [
           {
-            "title": "내 훈수 한 번에 월클들의 고질병이 고쳐짐",
-            "rank": 3
+            "title": "허난설헌의 남편이 되었다?",
+            "rank": 17
           },
           {
-            "title": "버림받은 단장이 라이벌팀의 구세주가 되었다",
-            "rank": 5
+            "title": "1957년, 식모는 아공간을 숨겼다",
+            "rank": 18
           },
           {
-            "title": "반강제적 제국주의자",
-            "rank": 6
+            "title": "고물로 만능이 되어버림",
+            "rank": 19
           },
           {
-            "title": "헌터님 저한테 덤비면 즉사합니다",
-            "rank": 10
-          },
-          {
-            "title": "막장드라마의 엔딩에 빙의했다",
-            "rank": 11
-          },
-          {
-            "title": "즉사기 들고 무림에 떨어지다",
-            "rank": 12
-          },
-          {
-            "title": "범죄 미드 속 경찰은 오늘도 죽지 않는다",
-            "rank": 14
-          },
-          {
-            "title": "판초우의의 마법사",
-            "rank": 15
-          },
-          {
-            "title": "병원 최고 의사인 줄 모르고 버림받음",
-            "rank": 16
-          },
-          {
-            "title": "중세 영주로 살아남기",
+            "title": "러시아 황제가 독재를 너무 잘함",
             "rank": 20
           },
           {
-            "title": "중세 이단왕이 발전을 너무 잘함",
-            "rank": 22
+            "title": "공돌이가 LA에서 비행기 만드는 이야기",
+            "rank": 21
           },
           {
-            "title": "오스만은 로마다",
+            "title": "19세기 대영제국에서 K-빵집으로 대박남",
             "rank": 23
           },
           {
-            "title": "시간 정지 능력으로 탑 등반",
+            "title": "29살 시장이 도시를 너무 잘 키움",
             "rank": 24
           },
           {
-            "title": "17세기 스페인에서 귀농합니다.",
+            "title": "회장님, 신점 보시려면 줄부터 서세요",
+            "rank": 25
+          },
+          {
+            "title": "할아버지 일을 물려받았더니 거물들이 몰려옴",
             "rank": 26
           },
           {
-            "title": "전역하는 날 북한군이 쳐들어왔다",
+            "title": "퓨전펑크의 멍게가 되었다",
             "rank": 27
           },
           {
-            "title": "만주 군벌이 한국인을 숨김",
+            "title": "아버지 밭 아래 초호화 쉘터가 있었다",
+            "rank": 28
+          },
+          {
+            "title": "신내림 받은 조연은 소소하게 산다",
             "rank": 29
+          },
+          {
+            "title": "회귀한 김대리는 속마음이 들린다",
+            "rank": 30
           }
         ],
         "exited": [
           {
-            "title": "1000조 셸터의 주인이 되었다",
-            "previousRank": 1
+            "title": "내 훈수 한 번에 월클들의 고질병이 고쳐짐",
+            "previousRank": 3
           },
           {
-            "title": "물에 잠긴 세상에서 내 배만 레벨업",
+            "title": "반강제적 제국주의자",
             "previousRank": 6
           },
           {
-            "title": "비자발적 종신 독재자",
-            "previousRank": 7
+            "title": "NBA의 폭군이 되었다",
+            "previousRank": 8
           },
           {
-            "title": "유일한 지구 출신 대군주가 되었다",
+            "title": "나 혼자 마법사인데 탑 등반",
+            "previousRank": 9
+          },
+          {
+            "title": "즉사기 들고 무림에 떨어지다",
             "previousRank": 12
           },
           {
-            "title": "고물로 만능이 되어버림",
-            "previousRank": 13
+            "title": "범죄 미드 속 경찰은 오늘도 죽지 않는다",
+            "previousRank": 14
           },
           {
-            "title": "즉사무기 들고 이세계로",
-            "previousRank": 16
+            "title": "판초우의의 마법사",
+            "previousRank": 15
           },
           {
-            "title": "세종이 집착하는 건축가가 되었다",
+            "title": "평범한 줄 알았는데 규격 외 천재였다",
             "previousRank": 17
           },
           {
-            "title": "국정원 금강불괴 블랙요원",
-            "previousRank": 18
-          },
-          {
-            "title": "법이 안 통해서 마공으로 때려죽임",
-            "previousRank": 19
-          },
-          {
-            "title": "우주 게임에서 나만 만렙이다",
+            "title": "중세 영주로 살아남기",
             "previousRank": 20
           },
           {
-            "title": "퓨전펑크에서 살아가는 법",
+            "title": "중세 이단왕이 발전을 너무 잘함",
+            "previousRank": 22
+          },
+          {
+            "title": "오스만은 로마다",
             "previousRank": 23
           },
           {
-            "title": "회귀한 김대리는 속마음이 들린다",
+            "title": "시간 정지 능력으로 탑 등반",
             "previousRank": 24
           },
           {
-            "title": "운기조식하는 침술명의",
-            "previousRank": 25
-          },
-          {
-            "title": "국과수 출신이 미국에서 세탁소 차렸더니 FBI가 집착함",
-            "previousRank": 27
-          },
-          {
-            "title": "사천당가의 CIA 비밀 요원",
+            "title": "만주 군벌이 한국인을 숨김",
             "previousRank": 29
-          },
-          {
-            "title": "회장님, 신점 보시려면 줄부터 서세요",
-            "previousRank": 30
           }
         ],
         "movers": [
           {
-            "title": "주인공이 1층에서 안 올라감",
-            "rank": 30,
-            "previousRank": 8,
-            "change": -22
-          },
-          {
-            "title": "퇴사 당했는데 파워볼 당첨되어 미국에서 호텔영업합니다",
-            "rank": 1,
-            "previousRank": 22,
-            "change": 21
-          },
-          {
-            "title": "소비에트가 쓰러지지 않아!",
-            "rank": 2,
-            "previousRank": 21,
-            "change": 19
-          },
-          {
-            "title": "버림받은 영웅의 아들이 전능한 힘을 각성함",
-            "rank": 25,
-            "previousRank": 9,
-            "change": -16
-          },
-          {
-            "title": "12살 소년공인데 대문호로 착각당했다",
-            "rank": 18,
-            "previousRank": 4,
-            "change": -14
-          },
-          {
-            "title": "미국 국세청 말단인데, 온갖 거물들이 나를 두려워함",
-            "rank": 28,
-            "previousRank": 14,
-            "change": -14
-          },
-          {
-            "title": "별 그리는 그림 천재",
-            "rank": 13,
-            "previousRank": 2,
-            "change": -11
-          },
-          {
-            "title": "평범한 줄 알았는데 규격 외 천재였다",
-            "rank": 17,
-            "previousRank": 28,
-            "change": 11
+            "title": "전역하는 날 북한군이 쳐들어왔다",
+            "rank": 12,
+            "previousRank": 27,
+            "change": 15
           },
           {
             "title": "고려에서 치트 없이 문명합니다",
-            "rank": 21,
-            "previousRank": 11,
-            "change": -10
+            "rank": 7,
+            "previousRank": 21,
+            "change": 14
           },
           {
-            "title": "NBA의 폭군이 되었다",
-            "rank": 8,
-            "previousRank": 15,
-            "change": 7
+            "title": "버림받은 영웅의 아들이 전능한 힘을 각성함",
+            "rank": 11,
+            "previousRank": 25,
+            "change": 14
+          },
+          {
+            "title": "17세기 스페인에서 귀농합니다.",
+            "rank": 14,
+            "previousRank": 26,
+            "change": 12
+          },
+          {
+            "title": "미국 국세청 말단인데, 온갖 거물들이 나를 두려워함",
+            "rank": 16,
+            "previousRank": 28,
+            "change": 12
+          },
+          {
+            "title": "예능신 강림한 방송천재가 돈을 쓸어담음",
+            "rank": 9,
+            "previousRank": 19,
+            "change": 10
+          },
+          {
+            "title": "주인공이 1층에서 안 올라감",
+            "rank": 22,
+            "previousRank": 30,
+            "change": 8
+          },
+          {
+            "title": "병원 최고 의사인 줄 모르고 버림받음",
+            "rank": 10,
+            "previousRank": 16,
+            "change": 6
+          },
+          {
+            "title": "막장드라마의 엔딩에 빙의했다",
+            "rank": 6,
+            "previousRank": 11,
+            "change": 5
+          },
+          {
+            "title": "12살 소년공인데 대문호로 착각당했다",
+            "rank": 15,
+            "previousRank": 18,
+            "change": 3
           }
         ]
       }
@@ -274,7 +250,7 @@
       "label": "선호작 베스트",
       "status": "failed",
       "count": 0,
-      "collectedAt": "2026-12-05T12:33:32+09:00",
+      "collectedAt": "2026-12-06T12:09:36+09:00",
       "collectionDate": null,
       "source": "https://mm.munpia.com/?ajx=1&menu=best&action=list&section=prefer&keyword=&page=1",
       "error": "1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음",
@@ -289,7 +265,7 @@
       "label": "베스트셀러",
       "status": "failed",
       "count": 0,
-      "collectedAt": "2026-12-05T12:33:32+09:00",
+      "collectedAt": "2026-12-06T12:09:36+09:00",
       "collectionDate": null,
       "source": "https://mm.munpia.com/?ajx=1&menu=best&action=list&section=plsa.bestseller&keyword=&page=1",
       "error": "1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음",
@@ -303,42 +279,34 @@
   },
   "periods": {
     "day": {
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
       "titleEntries": 30,
       "uniqueTitles": 30,
       "collectionDays": 1,
       "keywords": [
         {
-          "keyword": "천재",
-          "count": 3,
-          "score": 44,
-          "averageRank": 16.33,
-          "bestRank": 13,
-          "uniqueTitles": 3
-        },
-        {
-          "keyword": "마법사",
+          "keyword": "버림받",
           "count": 2,
-          "score": 38,
-          "averageRank": 12,
-          "bestRank": 9,
+          "score": 47,
+          "averageRank": 7.5,
+          "bestRank": 4,
           "uniqueTitles": 2
         },
         {
           "keyword": "미국",
           "count": 2,
-          "score": 33,
-          "averageRank": 14.5,
+          "score": 45,
+          "averageRank": 8.5,
           "bestRank": 1,
           "uniqueTitles": 2
         },
         {
-          "keyword": "버림받",
+          "keyword": "천재",
           "count": 2,
-          "score": 32,
-          "averageRank": 15,
-          "bestRank": 5,
+          "score": 40,
+          "averageRank": 11,
+          "bestRank": 9,
           "uniqueTitles": 2
         },
         {
@@ -380,22 +348,6 @@
           "averageRank": 1,
           "bestRank": 1,
           "uniqueTitles": 1
-        },
-        {
-          "keyword": "탑",
-          "count": 2,
-          "score": 29,
-          "averageRank": 16.5,
-          "bestRank": 9,
-          "uniqueTitles": 2
-        },
-        {
-          "keyword": "등반",
-          "count": 2,
-          "score": 29,
-          "averageRank": 16.5,
-          "bestRank": 9,
-          "uniqueTitles": 2
         },
         {
           "keyword": "소비에트",
@@ -422,119 +374,119 @@
           "uniqueTitles": 1
         },
         {
-          "keyword": "훈수",
-          "count": 1,
-          "score": 28,
-          "averageRank": 3,
-          "bestRank": 3,
-          "uniqueTitles": 1
-        },
-        {
-          "keyword": "번에",
-          "count": 1,
-          "score": 28,
-          "averageRank": 3,
-          "bestRank": 3,
-          "uniqueTitles": 1
-        },
-        {
-          "keyword": "월클들",
-          "count": 1,
-          "score": 28,
-          "averageRank": 3,
-          "bestRank": 3,
-          "uniqueTitles": 1
-        },
-        {
-          "keyword": "고질병",
-          "count": 1,
-          "score": 28,
-          "averageRank": 3,
-          "bestRank": 3,
-          "uniqueTitles": 1
-        },
-        {
-          "keyword": "고쳐짐",
-          "count": 1,
-          "score": 28,
-          "averageRank": 3,
-          "bestRank": 3,
-          "uniqueTitles": 1
-        },
-        {
           "keyword": "전쟁",
           "count": 1,
-          "score": 27,
-          "averageRank": 4,
-          "bestRank": 4,
+          "score": 28,
+          "averageRank": 3,
+          "bestRank": 3,
           "uniqueTitles": 1
         },
         {
           "keyword": "싫어서",
           "count": 1,
-          "score": 27,
-          "averageRank": 4,
-          "bestRank": 4,
+          "score": 28,
+          "averageRank": 3,
+          "bestRank": 3,
           "uniqueTitles": 1
         },
         {
           "keyword": "국방력",
           "count": 1,
-          "score": 27,
-          "averageRank": 4,
-          "bestRank": 4,
+          "score": 28,
+          "averageRank": 3,
+          "bestRank": 3,
           "uniqueTitles": 1
         },
         {
           "keyword": "올인했더니",
           "count": 1,
-          "score": 27,
-          "averageRank": 4,
-          "bestRank": 4,
+          "score": 28,
+          "averageRank": 3,
+          "bestRank": 3,
           "uniqueTitles": 1
         },
         {
           "keyword": "세계",
           "count": 1,
-          "score": 27,
-          "averageRank": 4,
-          "bestRank": 4,
+          "score": 28,
+          "averageRank": 3,
+          "bestRank": 3,
           "uniqueTitles": 1
         },
         {
           "keyword": "벌벌",
           "count": 1,
+          "score": 28,
+          "averageRank": 3,
+          "bestRank": 3,
+          "uniqueTitles": 1
+        },
+        {
+          "keyword": "단장",
+          "count": 1,
           "score": 27,
           "averageRank": 4,
           "bestRank": 4,
           "uniqueTitles": 1
         },
         {
-          "keyword": "단장",
-          "count": 1,
-          "score": 26,
-          "averageRank": 5,
-          "bestRank": 5,
-          "uniqueTitles": 1
-        },
-        {
           "keyword": "라이벌팀",
           "count": 1,
-          "score": 26,
-          "averageRank": 5,
-          "bestRank": 5,
+          "score": 27,
+          "averageRank": 4,
+          "bestRank": 4,
           "uniqueTitles": 1
         },
         {
           "keyword": "구세주",
           "count": 1,
+          "score": 27,
+          "averageRank": 4,
+          "bestRank": 4,
+          "uniqueTitles": 1
+        },
+        {
+          "keyword": "주식옵션",
+          "count": 1,
           "score": 26,
           "averageRank": 5,
           "bestRank": 5,
           "uniqueTitles": 1
         },
         {
-          "keyword": "반강제적",
+          "keyword": "대박났지",
+          "count": 1,
+          "score": 26,
+          "averageRank": 5,
+          "bestRank": 5,
+          "uniqueTitles": 1
+        },
+        {
+          "keyword": "동네",
+          "count": 1,
+          "score": 26,
+          "averageRank": 5,
+          "bestRank": 5,
+          "uniqueTitles": 1
+        },
+        {
+          "keyword": "슈퍼합니다",
+          "count": 1,
+          "score": 26,
+          "averageRank": 5,
+          "bestRank": 5,
+          "uniqueTitles": 1
+        },
+        {
+          "keyword": "세기",
+          "count": 2,
+          "score": 25,
+          "averageRank": 18.5,
+          "bestRank": 14,
+          "uniqueTitles": 2
+        },
+        {
+          "keyword": "막장드라마",
           "count": 1,
           "score": 25,
           "averageRank": 6,
@@ -542,19 +494,35 @@
           "uniqueTitles": 1
         },
         {
-          "keyword": "제국주의",
+          "keyword": "엔딩",
           "count": 1,
           "score": 25,
           "averageRank": 6,
           "bestRank": 6,
           "uniqueTitles": 1
+        },
+        {
+          "keyword": "빙의",
+          "count": 1,
+          "score": 25,
+          "averageRank": 6,
+          "bestRank": 6,
+          "uniqueTitles": 1
+        },
+        {
+          "keyword": "거물들",
+          "count": 2,
+          "score": 20,
+          "averageRank": 21,
+          "bestRank": 16,
+          "uniqueTitles": 2
         }
       ],
       "watched": {
         "미국": {
           "count": 2,
-          "score": 33,
-          "averageRank": 14.5,
+          "score": 45,
+          "averageRank": 8.5,
           "bestRank": 1
         },
         "집착": {
@@ -564,34 +532,34 @@
           "bestRank": null
         },
         "천재": {
-          "count": 3,
-          "score": 44,
-          "averageRank": 16.33,
-          "bestRank": 13
+          "count": 2,
+          "score": 40,
+          "averageRank": 11,
+          "bestRank": 9
         },
         "마법사": {
-          "count": 2,
-          "score": 38,
-          "averageRank": 12,
-          "bestRank": 9
-        },
-        "탑": {
-          "count": 2,
-          "score": 29,
-          "averageRank": 16.5,
-          "bestRank": 9
-        },
-        "회귀": {
           "count": 0,
           "score": 0,
           "averageRank": null,
           "bestRank": null
         },
+        "탑": {
+          "count": 0,
+          "score": 0,
+          "averageRank": null,
+          "bestRank": null
+        },
+        "회귀": {
+          "count": 1,
+          "score": 1,
+          "averageRank": 30,
+          "bestRank": 30
+        },
         "빙의": {
           "count": 1,
-          "score": 20,
-          "averageRank": 11,
-          "bestRank": 11
+          "score": 25,
+          "averageRank": 6,
+          "bestRank": 6
         },
         "재벌": {
           "count": 0,
@@ -612,127 +580,127 @@
           "bestRank": null
         },
         "신점": {
-          "count": 0,
-          "score": 0,
-          "averageRank": null,
-          "bestRank": null
+          "count": 1,
+          "score": 6,
+          "averageRank": 25,
+          "bestRank": 25
         },
         "착각": {
           "count": 1,
-          "score": 13,
-          "averageRank": 18,
-          "bestRank": 18
+          "score": 16,
+          "averageRank": 15,
+          "bestRank": 15
         }
       }
     },
     "week": {
-      "startDate": "2026-11-29",
-      "endDate": "2026-12-05",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-06",
       "titleEntries": 180,
-      "uniqueTitles": 64,
+      "uniqueTitles": 63,
       "collectionDays": 6,
       "keywords": [
         {
           "keyword": "천재",
           "count": 16,
-          "score": 297,
-          "averageRank": 12.44,
+          "score": 291,
+          "averageRank": 12.81,
           "bestRank": 1,
           "uniqueTitles": 4
         },
         {
           "keyword": "미국",
           "count": 14,
-          "score": 179,
-          "averageRank": 18.21,
+          "score": 178,
+          "averageRank": 18.29,
           "bestRank": 1,
           "uniqueTitles": 4
         },
         {
           "keyword": "버림받",
           "count": 8,
-          "score": 172,
-          "averageRank": 9.5,
-          "bestRank": 2,
+          "score": 167,
+          "averageRank": 10.13,
+          "bestRank": 4,
           "uniqueTitles": 2
         },
         {
           "keyword": "별",
           "count": 6,
-          "score": 155,
-          "averageRank": 5.17,
+          "score": 153,
+          "averageRank": 5.5,
           "bestRank": 1,
           "uniqueTitles": 1
         },
         {
           "keyword": "그리",
           "count": 6,
-          "score": 155,
-          "averageRank": 5.17,
+          "score": 153,
+          "averageRank": 5.5,
           "bestRank": 1,
           "uniqueTitles": 1
         },
         {
           "keyword": "그림",
           "count": 6,
-          "score": 155,
-          "averageRank": 5.17,
+          "score": 153,
+          "averageRank": 5.5,
           "bestRank": 1,
           "uniqueTitles": 1
         },
         {
           "keyword": "주식옵션",
           "count": 5,
-          "score": 138,
-          "averageRank": 3.4,
+          "score": 136,
+          "averageRank": 3.8,
           "bestRank": 1,
           "uniqueTitles": 1
         },
         {
           "keyword": "대박났지",
           "count": 5,
-          "score": 138,
-          "averageRank": 3.4,
+          "score": 136,
+          "averageRank": 3.8,
           "bestRank": 1,
           "uniqueTitles": 1
         },
         {
           "keyword": "동네",
           "count": 5,
-          "score": 138,
-          "averageRank": 3.4,
+          "score": 136,
+          "averageRank": 3.8,
           "bestRank": 1,
           "uniqueTitles": 1
         },
         {
           "keyword": "슈퍼합니다",
           "count": 5,
-          "score": 138,
-          "averageRank": 3.4,
+          "score": 136,
+          "averageRank": 3.8,
           "bestRank": 1,
           "uniqueTitles": 1
         },
         {
-          "keyword": "착각",
-          "count": 7,
-          "score": 135,
-          "averageRank": 11.71,
-          "bestRank": 3,
-          "uniqueTitles": 2
-        },
-        {
           "keyword": "소년공인데",
           "count": 6,
-          "score": 134,
-          "averageRank": 8.67,
+          "score": 135,
+          "averageRank": 8.5,
           "bestRank": 3,
           "uniqueTitles": 1
         },
         {
           "keyword": "대문호",
           "count": 6,
-          "score": 134,
-          "averageRank": 8.67,
+          "score": 135,
+          "averageRank": 8.5,
+          "bestRank": 3,
+          "uniqueTitles": 1
+        },
+        {
+          "keyword": "착각",
+          "count": 6,
+          "score": 135,
+          "averageRank": 8.5,
           "bestRank": 3,
           "uniqueTitles": 1
         },
@@ -745,10 +713,58 @@
           "uniqueTitles": 2
         },
         {
+          "keyword": "전쟁",
+          "count": 5,
+          "score": 122,
+          "averageRank": 6.6,
+          "bestRank": 3,
+          "uniqueTitles": 1
+        },
+        {
+          "keyword": "싫어서",
+          "count": 5,
+          "score": 122,
+          "averageRank": 6.6,
+          "bestRank": 3,
+          "uniqueTitles": 1
+        },
+        {
+          "keyword": "국방력",
+          "count": 5,
+          "score": 122,
+          "averageRank": 6.6,
+          "bestRank": 3,
+          "uniqueTitles": 1
+        },
+        {
+          "keyword": "올인했더니",
+          "count": 5,
+          "score": 122,
+          "averageRank": 6.6,
+          "bestRank": 3,
+          "uniqueTitles": 1
+        },
+        {
+          "keyword": "세계",
+          "count": 5,
+          "score": 122,
+          "averageRank": 6.6,
+          "bestRank": 3,
+          "uniqueTitles": 1
+        },
+        {
+          "keyword": "벌벌",
+          "count": 5,
+          "score": 122,
+          "averageRank": 6.6,
+          "bestRank": 3,
+          "uniqueTitles": 1
+        },
+        {
           "keyword": "독재",
           "count": 6,
-          "score": 119,
-          "averageRank": 11.17,
+          "score": 116,
+          "averageRank": 11.67,
           "bestRank": 7,
           "uniqueTitles": 2
         },
@@ -769,43 +785,27 @@
           "uniqueTitles": 3
         },
         {
-          "keyword": "영웅",
+          "keyword": "소비에트",
           "count": 5,
-          "score": 97,
-          "averageRank": 11.6,
-          "bestRank": 5,
+          "score": 101,
+          "averageRank": 10.8,
+          "bestRank": 2,
           "uniqueTitles": 1
         },
         {
-          "keyword": "아들",
+          "keyword": "쓰러지지",
           "count": 5,
-          "score": 97,
-          "averageRank": 11.6,
-          "bestRank": 5,
+          "score": 101,
+          "averageRank": 10.8,
+          "bestRank": 2,
           "uniqueTitles": 1
         },
         {
-          "keyword": "전능한",
+          "keyword": "않아",
           "count": 5,
-          "score": 97,
-          "averageRank": 11.6,
-          "bestRank": 5,
-          "uniqueTitles": 1
-        },
-        {
-          "keyword": "힘을",
-          "count": 5,
-          "score": 97,
-          "averageRank": 11.6,
-          "bestRank": 5,
-          "uniqueTitles": 1
-        },
-        {
-          "keyword": "각성",
-          "count": 5,
-          "score": 97,
-          "averageRank": 11.6,
-          "bestRank": 5,
+          "score": 101,
+          "averageRank": 10.8,
+          "bestRank": 2,
           "uniqueTitles": 1
         },
         {
@@ -839,45 +839,13 @@
           "averageRank": 12,
           "bestRank": 1,
           "uniqueTitles": 1
-        },
-        {
-          "keyword": "호텔영업합니다",
-          "count": 5,
-          "score": 95,
-          "averageRank": 12,
-          "bestRank": 1,
-          "uniqueTitles": 1
-        },
-        {
-          "keyword": "전쟁",
-          "count": 4,
-          "score": 94,
-          "averageRank": 7.5,
-          "bestRank": 4,
-          "uniqueTitles": 1
-        },
-        {
-          "keyword": "싫어서",
-          "count": 4,
-          "score": 94,
-          "averageRank": 7.5,
-          "bestRank": 4,
-          "uniqueTitles": 1
-        },
-        {
-          "keyword": "국방력",
-          "count": 4,
-          "score": 94,
-          "averageRank": 7.5,
-          "bestRank": 4,
-          "uniqueTitles": 1
         }
       ],
       "watched": {
         "미국": {
           "count": 14,
-          "score": 179,
-          "averageRank": 18.21,
+          "score": 178,
+          "averageRank": 18.29,
           "bestRank": 1
         },
         "집착": {
@@ -888,8 +856,8 @@
         },
         "천재": {
           "count": 16,
-          "score": 297,
-          "averageRank": 12.44,
+          "score": 291,
+          "averageRank": 12.81,
           "bestRank": 1
         },
         "마법사": {
@@ -905,9 +873,9 @@
           "bestRank": 5
         },
         "회귀": {
-          "count": 4,
-          "score": 22,
-          "averageRank": 25.5,
+          "count": 5,
+          "score": 23,
+          "averageRank": 26.4,
           "bestRank": 24
         },
         "빙의": {
@@ -923,10 +891,10 @@
           "bestRank": null
         },
         "아포칼립스": {
-          "count": 2,
-          "score": 6,
-          "averageRank": 28,
-          "bestRank": 27
+          "count": 1,
+          "score": 2,
+          "averageRank": 29,
+          "bestRank": 29
         },
         "무당": {
           "count": 0,
@@ -936,307 +904,307 @@
         },
         "신점": {
           "count": 4,
-          "score": 26,
-          "averageRank": 24.5,
+          "score": 24,
+          "averageRank": 25,
           "bestRank": 16
         },
         "착각": {
-          "count": 7,
+          "count": 6,
           "score": 135,
-          "averageRank": 11.71,
+          "averageRank": 8.5,
           "bestRank": 3
         }
       }
     },
     "month": {
-      "startDate": "2026-11-06",
-      "endDate": "2026-12-05",
-      "titleEntries": 2670,
-      "uniqueTitles": 149,
+      "startDate": "2026-11-07",
+      "endDate": "2026-12-06",
+      "titleEntries": 2550,
+      "uniqueTitles": 146,
       "collectionDays": 29,
       "keywords": [
         {
           "keyword": "천재",
-          "count": 201,
-          "score": 3565,
-          "averageRank": 13.26,
+          "count": 190,
+          "score": 3384,
+          "averageRank": 13.19,
           "bestRank": 1,
-          "uniqueTitles": 12
+          "uniqueTitles": 11
         },
         {
           "keyword": "미국",
-          "count": 216,
-          "score": 3261,
-          "averageRank": 15.9,
+          "count": 209,
+          "score": 3166,
+          "averageRank": 15.85,
           "bestRank": 1,
           "uniqueTitles": 10
         },
         {
           "keyword": "탑",
-          "count": 137,
-          "score": 2310,
-          "averageRank": 14.14,
+          "count": 126,
+          "score": 2129,
+          "averageRank": 14.1,
           "bestRank": 1,
           "uniqueTitles": 9
         },
         {
           "keyword": "등반",
-          "count": 112,
-          "score": 2139,
-          "averageRank": 11.9,
+          "count": 104,
+          "score": 1982,
+          "averageRank": 11.94,
           "bestRank": 1,
           "uniqueTitles": 3
         },
         {
-          "keyword": "마법사",
-          "count": 105,
-          "score": 1896,
-          "averageRank": 12.94,
-          "bestRank": 1,
-          "uniqueTitles": 4
-        },
-        {
           "keyword": "버림받",
-          "count": 78,
-          "score": 1863,
-          "averageRank": 7.12,
+          "count": 76,
+          "score": 1811,
+          "averageRank": 7.17,
           "bestRank": 1,
           "uniqueTitles": 2
         },
         {
+          "keyword": "마법사",
+          "count": 98,
+          "score": 1756,
+          "averageRank": 13.08,
+          "bestRank": 1,
+          "uniqueTitles": 4
+        },
+        {
           "keyword": "해고당한",
-          "count": 112,
-          "score": 1705,
-          "averageRank": 15.78,
+          "count": 108,
+          "score": 1632,
+          "averageRank": 15.89,
           "bestRank": 1,
           "uniqueTitles": 9
         },
         {
           "keyword": "각성",
-          "count": 87,
-          "score": 1419,
-          "averageRank": 14.69,
+          "count": 86,
+          "score": 1396,
+          "averageRank": 14.77,
           "bestRank": 1,
           "uniqueTitles": 5
         },
         {
           "keyword": "모르고",
-          "count": 71,
-          "score": 1418,
-          "averageRank": 11.03,
+          "count": 68,
+          "score": 1349,
+          "averageRank": 11.16,
           "bestRank": 1,
           "uniqueTitles": 4
         },
         {
           "keyword": "막장드라마",
-          "count": 55,
-          "score": 1231,
-          "averageRank": 8.62,
+          "count": 53,
+          "score": 1191,
+          "averageRank": 8.53,
           "bestRank": 3,
           "uniqueTitles": 1
         },
         {
           "keyword": "엔딩",
-          "count": 55,
-          "score": 1231,
-          "averageRank": 8.62,
+          "count": 53,
+          "score": 1191,
+          "averageRank": 8.53,
           "bestRank": 3,
           "uniqueTitles": 1
         },
         {
           "keyword": "빙의",
-          "count": 55,
-          "score": 1231,
-          "averageRank": 8.62,
+          "count": 53,
+          "score": 1191,
+          "averageRank": 8.53,
           "bestRank": 3,
           "uniqueTitles": 1
         },
         {
           "keyword": "독재",
-          "count": 74,
-          "score": 1103,
-          "averageRank": 16.09,
+          "count": 70,
+          "score": 1056,
+          "averageRank": 15.91,
           "bestRank": 7,
           "uniqueTitles": 2
         },
         {
+          "keyword": "퇴사",
+          "count": 55,
+          "score": 1054,
+          "averageRank": 11.84,
+          "bestRank": 1,
+          "uniqueTitles": 2
+        },
+        {
           "keyword": "잘함",
-          "count": 79,
-          "score": 1098,
-          "averageRank": 17.1,
+          "count": 76,
+          "score": 1046,
+          "averageRank": 17.24,
           "bestRank": 7,
           "uniqueTitles": 3
         },
         {
           "keyword": "숨김",
-          "count": 61,
-          "score": 1097,
-          "averageRank": 13.02,
-          "bestRank": 1,
-          "uniqueTitles": 2
-        },
-        {
-          "keyword": "퇴사",
           "count": 57,
-          "score": 1081,
-          "averageRank": 12.04,
+          "score": 1030,
+          "averageRank": 12.93,
           "bestRank": 1,
           "uniqueTitles": 2
         },
         {
           "keyword": "파워볼",
-          "count": 57,
-          "score": 1048,
-          "averageRank": 12.61,
+          "count": 54,
+          "score": 1011,
+          "averageRank": 12.28,
           "bestRank": 1,
           "uniqueTitles": 2
-        },
-        {
-          "keyword": "헌터",
-          "count": 58,
-          "score": 1025,
-          "averageRank": 13.33,
-          "bestRank": 7,
-          "uniqueTitles": 4
-        },
-        {
-          "keyword": "최고",
-          "count": 47,
-          "score": 1019,
-          "averageRank": 9.32,
-          "bestRank": 1,
-          "uniqueTitles": 2
-        },
-        {
-          "keyword": "선협",
-          "count": 39,
-          "score": 1010,
-          "averageRank": 5.1,
-          "bestRank": 1,
-          "uniqueTitles": 1
-        },
-        {
-          "keyword": "땅굴",
-          "count": 39,
-          "score": 1010,
-          "averageRank": 5.1,
-          "bestRank": 1,
-          "uniqueTitles": 1
         },
         {
           "keyword": "주식옵션",
-          "count": 39,
-          "score": 1002,
-          "averageRank": 5.31,
+          "count": 38,
+          "score": 983,
+          "averageRank": 5.13,
           "bestRank": 1,
           "uniqueTitles": 1
         },
         {
           "keyword": "대박났지",
-          "count": 39,
-          "score": 1002,
-          "averageRank": 5.31,
+          "count": 38,
+          "score": 983,
+          "averageRank": 5.13,
           "bestRank": 1,
           "uniqueTitles": 1
         },
         {
           "keyword": "동네",
-          "count": 39,
-          "score": 1002,
-          "averageRank": 5.31,
+          "count": 38,
+          "score": 983,
+          "averageRank": 5.13,
           "bestRank": 1,
           "uniqueTitles": 1
         },
         {
           "keyword": "슈퍼합니다",
-          "count": 39,
-          "score": 1002,
-          "averageRank": 5.31,
+          "count": 38,
+          "score": 983,
+          "averageRank": 5.13,
+          "bestRank": 1,
+          "uniqueTitles": 1
+        },
+        {
+          "keyword": "헌터",
+          "count": 55,
+          "score": 980,
+          "averageRank": 13.18,
+          "bestRank": 7,
+          "uniqueTitles": 4
+        },
+        {
+          "keyword": "최고",
+          "count": 45,
+          "score": 968,
+          "averageRank": 9.49,
+          "bestRank": 1,
+          "uniqueTitles": 2
+        },
+        {
+          "keyword": "선협",
+          "count": 37,
+          "score": 950,
+          "averageRank": 5.32,
+          "bestRank": 1,
+          "uniqueTitles": 1
+        },
+        {
+          "keyword": "땅굴",
+          "count": 37,
+          "score": 950,
+          "averageRank": 5.32,
           "bestRank": 1,
           "uniqueTitles": 1
         },
         {
           "keyword": "반강제적",
-          "count": 45,
-          "score": 999,
-          "averageRank": 8.8,
+          "count": 42,
+          "score": 940,
+          "averageRank": 8.62,
           "bestRank": 2,
           "uniqueTitles": 1
         },
         {
           "keyword": "제국주의",
-          "count": 45,
-          "score": 999,
-          "averageRank": 8.8,
+          "count": 42,
+          "score": 940,
+          "averageRank": 8.62,
           "bestRank": 2,
           "uniqueTitles": 1
         },
         {
-          "keyword": "훈수",
-          "count": 42,
-          "score": 980,
-          "averageRank": 7.67,
+          "keyword": "당했는데",
+          "count": 43,
+          "score": 936,
+          "averageRank": 9.23,
           "bestRank": 1,
           "uniqueTitles": 1
         },
         {
-          "keyword": "번에",
-          "count": 42,
-          "score": 980,
-          "averageRank": 7.67,
+          "keyword": "당첨되어",
+          "count": 43,
+          "score": 936,
+          "averageRank": 9.23,
           "bestRank": 1,
           "uniqueTitles": 1
         },
         {
-          "keyword": "월클들",
-          "count": 42,
-          "score": 980,
-          "averageRank": 7.67,
+          "keyword": "호텔영업합니다",
+          "count": 43,
+          "score": 936,
+          "averageRank": 9.23,
           "bestRank": 1,
           "uniqueTitles": 1
         }
       ],
       "watched": {
         "미국": {
-          "count": 216,
-          "score": 3261,
-          "averageRank": 15.9,
+          "count": 209,
+          "score": 3166,
+          "averageRank": 15.85,
           "bestRank": 1
         },
         "집착": {
-          "count": 56,
-          "score": 618,
-          "averageRank": 19.96,
+          "count": 54,
+          "score": 600,
+          "averageRank": 19.89,
           "bestRank": 7
         },
         "천재": {
-          "count": 201,
-          "score": 3565,
-          "averageRank": 13.26,
+          "count": 190,
+          "score": 3384,
+          "averageRank": 13.19,
           "bestRank": 1
         },
         "마법사": {
-          "count": 105,
-          "score": 1896,
-          "averageRank": 12.94,
+          "count": 98,
+          "score": 1756,
+          "averageRank": 13.08,
           "bestRank": 1
         },
         "탑": {
-          "count": 137,
-          "score": 2310,
-          "averageRank": 14.14,
+          "count": 126,
+          "score": 2129,
+          "averageRank": 14.1,
           "bestRank": 1
         },
         "회귀": {
-          "count": 4,
-          "score": 22,
-          "averageRank": 25.5,
+          "count": 5,
+          "score": 23,
+          "averageRank": 26.4,
           "bestRank": 24
         },
         "빙의": {
-          "count": 55,
-          "score": 1231,
-          "averageRank": 8.62,
+          "count": 53,
+          "score": 1191,
+          "averageRank": 8.53,
           "bestRank": 3
         },
         "재벌": {
@@ -1259,24 +1227,20 @@
         },
         "신점": {
           "count": 30,
-          "score": 430,
-          "averageRank": 16.67,
-          "bestRank": 7
+          "score": 412,
+          "averageRank": 17.27,
+          "bestRank": 8
         },
         "착각": {
-          "count": 75,
-          "score": 944,
-          "averageRank": 18.41,
+          "count": 71,
+          "score": 879,
+          "averageRank": 18.62,
           "bestRank": 3
         }
       }
     }
   },
   "collectionLog": [
-    {
-      "date": "2026-11-29",
-      "message": "무료 베스트 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음) · 유료 베스트 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음) · 선독점 베스트 30개 · 선호작 베스트 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음) · 베스트셀러 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음)"
-    },
     {
       "date": "2026-11-30",
       "message": "무료 베스트 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음) · 유료 베스트 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음) · 선독점 베스트 30개 · 선호작 베스트 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음) · 베스트셀러 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음)"
@@ -1299,6 +1263,10 @@
     },
     {
       "date": "2026-12-05",
+      "message": "무료 베스트 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음) · 유료 베스트 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음) · 선독점 베스트 30개 · 선호작 베스트 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음) · 베스트셀러 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음)"
+    },
+    {
+      "date": "2026-12-06",
       "message": "무료 베스트 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음) · 유료 베스트 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음) · 선독점 베스트 30개 · 선호작 베스트 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음) · 베스트셀러 0개 (1페이지 응답 없음; 2페이지 응답 없음; 3페이지 응답 없음)"
     }
   ]
