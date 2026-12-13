@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T20:48:08+09:00",
+  "updatedAt": "2026-12-13T18:35:02+09:00",
   "snapshots": [
     {
       "date": "2026-07-23",
@@ -25856,13 +25856,89 @@
           "titles": []
         }
       }
+    },
+    {
+      "date": "2026-12-13",
+      "rankings": {
+        "free_today": {
+          "label": "무료 베스트",
+          "collectedAt": "2026-12-13T18:35:02+09:00",
+          "collectionDate": null,
+          "status": "failed",
+          "source": "https://mm.munpia.com/?ajx=1&menu=best&action=list&section=today&keyword=&page=1",
+          "error": "1페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 2페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 3페이지 해석 실패: Expecting value: line 1 column 1 (char 0)",
+          "titles": []
+        },
+        "paid_today": {
+          "label": "유료 베스트",
+          "collectedAt": "2026-12-13T18:35:02+09:00",
+          "collectionDate": null,
+          "status": "failed",
+          "source": "https://mm.munpia.com/?ajx=1&menu=best&action=list&section=plsa.eachtoday&keyword=&page=1",
+          "error": "1페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 2페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 3페이지 해석 실패: Expecting value: line 1 column 1 (char 0)",
+          "titles": []
+        },
+        "exclusive_today": {
+          "label": "선독점 베스트",
+          "collectedAt": "2026-12-13T18:35:02+09:00",
+          "collectionDate": null,
+          "status": "complete",
+          "source": "https://www.munpia.com/best/plsa.exclusive-eachtoday",
+          "titles": [
+            "방출당한 기사가 능력을 각성함",
+            "12살 소년공인데 대문호로 착각당했다",
+            "고졸백수가 돈이 너무 많음",
+            "주식옵션으로 대박났지만 동네에서 슈퍼합니다",
+            "물에 잠긴 세상에서 내 배만 레벨업",
+            "고려에서 치트 없이 문명합니다",
+            "전쟁이 싫어서 국방력에 올인했더니 전 세계가 벌벌 떰",
+            "병원 최고 의사인 줄 모르고 버림받음",
+            "헌터님 저한테 덤비면 즉사합니다",
+            "주인공이 1층에서 안 올라감",
+            "버림받은 영웅의 아들이 전능한 힘을 각성함",
+            "미국 국세청 말단인데, 온갖 거물들이 나를 두려워함",
+            "법이 안 통해서 마공으로 때려죽임",
+            "회귀한 김대리는 속마음이 들린다",
+            "공돌이가 LA에서 비행기 만드는 이야기",
+            "29살 시장이 도시를 너무 잘 키움",
+            "고물로 만능이 되어버림",
+            "퓨전펑크에서 살아가는 법",
+            "운기조식하는 침술명의",
+            "신내림 받은 조연은 소소하게 산다",
+            "회장님, 신점 보시려면 줄부터 서세요",
+            "미국 시골에서 올드카 복원으로 대박",
+            "퓨전펑크의 멍게가 되었다",
+            "병가 거절당한 평민 기사는 세계 최강임",
+            "퇴사 당했는데 파워볼 당첨되어 미국에서 호텔영업합니다",
+            "선협식 수련에 드래곤 하트를 더하면",
+            "탐관오리가 충신으로 착각당함",
+            "모두 탑에 갇혔는데 나만 출퇴근한다",
+            "왜 자꾸 드라마가 잘되는데!",
+            "망한 재벌이 국가권력급 신기술을 독점함"
+          ]
+        },
+        "favorites": {
+          "label": "선호작 베스트",
+          "collectedAt": "2026-12-13T18:35:02+09:00",
+          "collectionDate": null,
+          "status": "failed",
+          "source": "https://mm.munpia.com/?ajx=1&menu=best&action=list&section=prefer&keyword=&page=1",
+          "error": "1페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 2페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 3페이지 해석 실패: Expecting value: line 1 column 1 (char 0)",
+          "titles": []
+        },
+        "bestseller": {
+          "label": "베스트셀러",
+          "collectedAt": "2026-12-13T18:35:02+09:00",
+          "collectionDate": null,
+          "status": "failed",
+          "source": "https://mm.munpia.com/?ajx=1&menu=best&action=list&section=plsa.bestseller&keyword=&page=1",
+          "error": "1페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 2페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 3페이지 해석 실패: Expecting value: line 1 column 1 (char 0)",
+          "titles": []
+        }
+      }
     }
   ],
   "collectionLog": [
-    {
-      "date": "2026-10-03",
-      "message": "무료 베스트 30개 · 유료 베스트 30개 · 선독점 베스트 30개 · 선호작 베스트 30개 · 베스트셀러 30개"
-    },
     {
       "date": "2026-10-04",
       "message": "무료 베스트 30개 · 유료 베스트 30개 · 선독점 베스트 30개 · 선호작 베스트 30개 · 베스트셀러 30개"
@@ -26217,6 +26293,10 @@
     },
     {
       "date": "2026-12-12",
+      "message": "무료 베스트 0개 (1페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 2페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 3페이지 해석 실패: Expecting value: line 1 column 1 (char 0)) · 유료 베스트 0개 (1페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 2페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 3페이지 해석 실패: Expecting value: line 1 column 1 (char 0)) · 선독점 베스트 30개 · 선호작 베스트 0개 (1페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 2페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 3페이지 해석 실패: Expecting value: line 1 column 1 (char 0)) · 베스트셀러 0개 (1페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 2페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 3페이지 해석 실패: Expecting value: line 1 column 1 (char 0))"
+    },
+    {
+      "date": "2026-12-13",
       "message": "무료 베스트 0개 (1페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 2페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 3페이지 해석 실패: Expecting value: line 1 column 1 (char 0)) · 유료 베스트 0개 (1페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 2페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 3페이지 해석 실패: Expecting value: line 1 column 1 (char 0)) · 선독점 베스트 30개 · 선호작 베스트 0개 (1페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 2페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 3페이지 해석 실패: Expecting value: line 1 column 1 (char 0)) · 베스트셀러 0개 (1페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 2페이지 해석 실패: Expecting value: line 1 column 1 (char 0); 3페이지 해석 실패: Expecting value: line 1 column 1 (char 0))"
     }
   ]
